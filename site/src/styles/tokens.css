@@ -33,7 +33,7 @@
 
   --color-text:            #1A1362;
   --color-text-inverse:    #FFFFFF;
-  --color-text-menu:       #000000;     /* mobile menu links are BLACK, not navy */
+  --color-text-menu:       #1A1362;     /* rework: navy for brand coherence (ref was #000, 13:1 on menu ground) */
   --color-text-field:      #000000;
 
   --color-primary:   #1A1362;           /* ink */
@@ -41,7 +41,7 @@
 
   --color-announce-bg:             #1A1362;
   --color-announce-text:           #FFFFFF;
-  --color-announce-bg-menu-open:   #000000;   /* re-themes when the burger opens */
+  --color-announce-bg-menu-open:   #1A1362;   /* rework: stay navy when the burger opens (ref re-themed to #000) */
   --color-announce-text-menu-open: #F5F4F3;
 
   /* Buttons are THEME-SCOPED. Never hard-code a button fill; set
@@ -57,7 +57,7 @@
   --color-newsletter-text: #F5F4F3;      /* NOT pure white */
 
   --color-icon:            #1A1362;      /* header glyphs */
-  --color-icon-footer:     #000000;      /* footer glyphs — genuinely different */
+  --color-icon-footer:     #1A1362;      /* rework: match header navy (ref footer glyphs were #000) */
   --color-icon-hover-bg:   #90B09D;
   --color-icon-hover-fg:   #FFFFFF;
 

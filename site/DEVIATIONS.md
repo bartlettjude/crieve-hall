@@ -1,7 +1,7 @@
 # Deviations from the reference site
 
-The build brief pre-approved **three** deliberate deviations. There are **six**.
-The three extra ones are listed and justified below — none is accidental.
+The build brief pre-approved **three** deliberate deviations. There are **nine**.
+The extra ones are listed and justified below — none is accidental.
 
 Verify with `npm run verify` (geometry + interaction laws) and `npm run qa`
 (accessibility, SEO, page weight).
@@ -68,6 +68,36 @@ The seal now ships as AVIF at the exact size it renders — the footer seal is
 the reference, is the same seal asset at 5% opacity, so it costs nothing extra.
 
 If the client has vector artwork, drop it in and set `transparent` on `<Img>`.
+
+---
+
+## Rework: brand-coherence fixes (3)
+
+The audit (`01-visual-identity.md` §1.3) flags four places where the reference's
+own brand system breaks — all involving **pure black `#000000`**, a colour that
+appears *nowhere else* in the three-colour system (navy/sage/off-white). §1.3
+states: "A faithful rebuild reproduces the four defects. A *better* rebuild fixes
+them — but should fix them knowingly." Defect #3 (CTA contrast) was already fixed
+in Deviation 1. These three fix the remaining black inconsistencies, at the token
+level in `tokens.css`. All are one-line reverts.
+
+### 7. Footer social icons — navy, not black
+`--color-icon-footer` `#000000` → navy `#1A1362`. Now matches the header glyphs.
+Resolves §1.3 inconsistency #2 ("footer social icons are black; header icons are
+navy"). Revert: restore `#000000`.
+
+### 8. Mobile-menu-open announcement bar stays navy
+`--color-announce-bg-menu-open` `#000000` → navy `#1A1362`. Opening the burger no
+longer re-themes the navy bar to black. Off-white text (`#F5F4F3`) on navy is
+~11:1. Resolves the first half of §1.3 inconsistency #4. Revert: restore `#000000`.
+
+### 9. Mobile-menu links — navy, not black
+`--color-text-menu` `#000000` → navy `#1A1362`. Menu links now render in brand
+navy (13:1 on the `#F5F4F3` menu ground). Resolves the second half of §1.3
+inconsistency #4. Revert: restore `#000000`.
+
+**All three are visible changes and, like the CTA fix, should be shown to the
+client — they make the rebuild *more* coherent than the reference, on purpose.**
 
 ---
 

@@ -126,7 +126,7 @@ body.menu-open { overflow: hidden; }
   text-align: center;
 }
 .header__menu .nav__link {
-  color: var(--color-text-menu);   /* BLACK, not navy */
+  color: var(--color-text-menu);   /* rework: navy for brand coherence */
   font-size: 33.15px;
   line-height: 1;
 }
