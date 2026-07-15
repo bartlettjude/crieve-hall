@@ -101,6 +101,35 @@ client — they make the rebuild *more* coherent than the reference, on purpose.
 
 ---
 
+## Rework: /store hidden until it has products (1)
+
+### 10. `/store` removed from nav, `noindex`, out of the sitemap
+Client decision (2026-07-15): hide the store until there is real merch. The empty
+`/store` shell still resolves at its URL (no 404, no broken cart link), but it is:
+- **removed from the header/mobile nav** (`nav.json`),
+- **`noindex, follow`** (won't be indexed while empty),
+- **excluded from the sitemap** (`astro.config.mjs` filter).
+
+To bring it back: re-add the nav entry, drop `noindex` on `store.astro`, and remove
+`store` from the sitemap filter. **Note:** the header **cart button still links to
+`/store/`** — left as standard storefront chrome; revisit if the cart should be
+hidden while there are no products.
+
+---
+
+## Bug fixed: `noindex` never actually applied
+
+`Base.astro` had **no named `head` slot**, so the `<meta name="robots" … slot="head">`
+that `bagel-cam.astro` (and, briefly, `store.astro`) passed rendered as a dead
+element inside `<main>` and did nothing — **`/bagel-cam` was not actually `noindex`
+despite intending to be.** Fixed by adding a real `noindex` prop to `Base.astro`
+that emits the robots meta inside `<head>`. Both `/store` and `/bagel-cam` now
+carry `noindex, follow` in the built HTML (verified) and are excluded from the
+sitemap. Per the client's "leave bagel-cam alone", its behaviour is otherwise
+unchanged — this only restores the page's own already-declared intent.
+
+---
+
 ## Source typos fixed (not reproduced)
 
 | Where | Was | Now |

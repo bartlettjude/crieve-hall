@@ -13,9 +13,11 @@ interface Props {
    *  white/default -> sage. white-bold -> navy (every inner page). */
   theme?: 'white' | 'white-bold' | 'dark-bold' | 'bright';
   image?: string;
+  /** Keep the page out of search indexes (hidden/placeholder pages). */
+  noindex?: boolean;
 }
 
-const { title, description, theme = 'white-bold', image = '/images/hero.jpg' } = Astro.props;
+const { title, description, theme = 'white-bold', image = '/images/hero.jpg', noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const ogImage = new URL(image, Astro.site).href;
 
@@ -61,6 +63,7 @@ const jsonLd = {
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title}</title>
   <meta name="description" content={description} />
+  {noindex && <meta name="robots" content="noindex, follow" />}
   <link rel="canonical" href={canonical} />
 
   <link rel="icon" href="/favicon.ico" sizes="any" />

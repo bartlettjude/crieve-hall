@@ -5,6 +5,5 @@
   { "label": "Gift Cards", "href": "/gift-cards/" },
   { "label": "Careers",    "href": "/careers/" },
   { "label": "Gallery",    "href": "/gallery/" },
-  { "label": "Contact",    "href": "/contact/" },
-  { "label": "Store",      "href": "/store/" }
+  { "label": "Contact",    "href": "/contact/" }
 ]
