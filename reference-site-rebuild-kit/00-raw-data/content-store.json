@@ -1,0 +1,18 @@
+{
+  "path": "/store",
+  "title": "CHBCo. Store — Crieve Hall Bagel Co.",
+  "metaDesc": null,
+  "ogTitle": "CHBCo. Store —  Crieve Hall Bagel Co.",
+  "ogImage": null,
+  "h1Count": 1,
+  "content": [
+    "[h1] Shop CHBCo.",
+    "[h3] Bagels, Subscriptions, Holiday Pre-Orders and more!",
+    "[li] Pre-Orders",
+    "[h4] No results found",
+    "[p] No results match your search. Try removing a few filters."
+  ],
+  "links": [
+    "Pre-Orders -> /store/-pre-orders"
+  ]
+}

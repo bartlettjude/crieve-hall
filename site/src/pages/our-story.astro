@@ -1,0 +1,87 @@
+---
+import Base from '../layouts/Base.astro';
+import Img from '../components/Img.astro';
+
+// The reference has ZERO <h1> here — both headings are PNGs. Both are live text
+// now. The founders photo also overlapped the body copy by ~330px at 1440px on
+// the reference; the layout is reproduced, the collision is not.
+const BENEFITS = [
+  'is lower in gluten than non-fermented breads',
+  'is higher in antioxidants and amino acids',
+  'has a lower glycemic index',
+  'is lower in phytic acid (known to inhibit the absorption of iron, calcium, and zinc)',
+  'and improves gut health…',
+];
+---
+<Base
+  title="Our Story — Crieve Hall Bagel Co."
+  description="We're Ben and Lizzy. We started Crieve Hall Bagel Co. in our home kitchen during quarantine, making sourdough bagels for our neighbors south of Nashville."
+>
+  <section class="section story">
+    <div class="container story__inner">
+      <div class="story__copy">
+        <h1 class="story__title"><span class="highlight">Our Story</span></h1>
+        <p>
+          We are Ben and Lizzy, and we formed Crieve Hall Bagel Co. right out of our home
+          kitchen (with two little ones running around, during a quarantine!) with the original
+          goal of providing some delicious, fresh, fermented sourdough bagels to our friends and
+          neighbors south of Nashville. We saw ourselves as a literal mom-and-pop shop in our
+          home, and it was never intended to grow much beyond that.
+        </p>
+        <p>
+          Thanks to some strong word-of-mouth support from the surrounding community, our plans
+          changed and Crieve Hall Bagel Co. continues to bake and grow each day. We are proud to
+          use fresh, whole ingredients to provide the only sourdough bagels around. We believe in
+          quality, and we believe in kindness, and it's been amazing to share those values with
+          all of you every day through our baking!
+        </p>
+      </div>
+
+      <Img
+        class="story__photo"
+        src="our-story-bg.png"
+        alt="Ben and Lizzy in the bakery, behind a letterboard reading Authenticity, Hustle, Teamwork, Joy"
+        sizes="(max-width: 767px) 100vw, 550px"
+        widths={[550, 1100]}
+      />
+    </div>
+  </section>
+
+  <section class="section sourdough">
+    <div class="container">
+      <h2 class="sourdough__title"><span class="highlight">The Power of Sour(dough)</span></h2>
+
+      <p class="sourdough__intro">
+        Did you know sourdough bread is a much healthier alternative to traditional white and
+        even whole wheat bread, all while being just as delicious — if not more?
+      </p>
+
+      <h3 class="sourdough__lead">Sourdough bread…</h3>
+      <ul class="sourdough__list">
+        {BENEFITS.map((b) => <li>… {b}</li>)}
+      </ul>
+      <h3 class="sourdough__lead">… who wouldn't want a bite of that?</h3>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .story__inner { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+  .story__title { font-size: 56px; margin-bottom: 32px; }
+  .story__copy p { font-size: 16px; line-height: 1.55; }
+  .story__copy p + p { margin-top: 20px; }
+  .story__photo { width: 100%; height: auto; }
+
+  .sourdough { background: var(--color-background-cool); }
+  .sourdough__title { font-size: 44px; margin-bottom: 28px; }
+  .sourdough__intro { font-size: 16px; line-height: 1.55; max-width: 720px; }
+  .sourdough__lead { margin-top: 32px; }
+  .sourdough__list { margin-top: 16px; display: grid; gap: 10px; }
+  .sourdough__list li { font-size: 16px; line-height: 1.4; }
+
+  @media (max-width: 767px) {
+    .story__inner { grid-template-columns: 1fr; gap: 32px; }
+    .story__title { font-size: 38px; }
+    .sourdough__title { font-size: 30px; }
+  }
+</style>

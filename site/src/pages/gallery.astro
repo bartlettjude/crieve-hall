@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import Img from '../components/Img.astro';
+
+// The reference sets alt to the raw filename ("IMG_9047.jpg") — worse than
+// empty, because a screen reader reads it aloud. These descriptions were
+// written from the photographs. The reference also has no <h1> and a leftover
+// working title, "Gallery 3".
+const PHOTOS = [
+  ['gallery-01.jpg', 'A hand holding an iced lemonade over the grass, next to a tie-dye Crieve Hall Bagel Co. sticker', 1024, 769],
+  ['gallery-02.jpg', 'Inside the shop: two staff members working behind the espresso bar, with ferns and trailing plants along the counter', 1169, 1458],
+  ['gallery-03.jpg', 'An overhead catering spread — assorted bagels fanned around tubs of schmear, beside a lox tray with tomato, cucumber and red onion', 768, 1024],
+  ['gallery-04.jpg', 'The Schmear Kindness mark: a hand-drawn bagel on a sage green field, lettered Crieve Hall Bagel Co.', 1170, 1155],
+  ['gallery-05.jpg', 'A bag of Crieve Hall Bagel Blend coffee resting on a pile of flour-dusted everything and sesame bagels', 886, 886],
+  ['gallery-06.jpg', 'A stack of halved bagelwiches showing their cross-sections — egg, bacon, greens and schmear', 1024, 768],
+  ['gallery-07.jpg', 'Two open-faced bagels on a wood board, piled with arugula, halved cherry tomatoes and red onion', 1170, 1451],
+  ['gallery-08.jpg', 'Two children watching from the counter, beneath a letterboard reading Authenticity, Hustle, Teamwork, Joy', 1372, 1108],
+  ['gallery-09.jpg', 'Assorted sourdough bagels on marble with a sprig of rosemary and scattered everything seasoning', 1170, 1455],
+  ['gallery-10.jpg', 'A bacon, egg and greens bagelwich held up in front of the shop window', 1170, 1450],
+  ['gallery-11.jpg', 'An overhead box of assorted bagels — everything, sesame, plain and cinnamon sugar', 1500, 2000],
+  ['gallery-12.jpg', 'A catering box of breakfast bagelwiches beside a box of assorted bagels and a tub of schmear', 1500, 1125],
+] as const;
+---
+<Base
+  title="Gallery — Crieve Hall Bagel Co."
+  description="Photographs from both Crieve Hall Bagel Co. shops in Nashville — bagels, bagelwiches, catering spreads, coffee and the people who make them."
+>
+  <section class="section">
+    <div class="container">
+      <h1 class="page-head__title h1--menu" style="margin-bottom:48px">
+        <span class="highlight">Gallery</span>
+      </h1>
+
+      <div class="masonry">
+        {PHOTOS.map(([src, alt]) => (
+          <Img src={src} alt={alt} sizes="(max-width: 500px) 100vw, (max-width: 900px) 50vw, 364px" widths={[364, 728]} />
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>

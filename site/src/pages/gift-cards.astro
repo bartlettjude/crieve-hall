@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import Button from '../components/Button.astro';
+import Img from '../components/Img.astro';
+---
+<Base
+  title="Gift Cards — Crieve Hall Bagel Co."
+  description="Crieve Hall Bagel Co. gift cards, available in-store and online. Sourdough bagels, coffee and schmear in Nashville."
+>
+  <section class="section">
+    <div class="container">
+      <div class="page-head">
+        <div class="page-head__copy">
+          <h1 class="page-head__title h1--gift"><span class="highlight">Gift Cards</span></h1>
+          <p class="page-head__lede">
+            We offer gift cards available both in-store and online for all of your gift-giving needs!
+          </p>
+        </div>
+        <div class="page-head__cta">
+          <Button href="https://www.toasttab.com/crievehallbagelco/giftcards">Purchase Gift Card</Button>
+        </div>
+      </div>
+
+      <Img
+        style="margin-top:64px;width:100%;height:auto"
+        src="gift-cards.jpg"
+        alt="A Crieve Hall Bagel Co. gift card resting beside a sliced sourdough bagel and a cup of coffee"
+        widths={[750, 1115, 2230]}
+      />
+    </div>
+  </section>
+</Base>

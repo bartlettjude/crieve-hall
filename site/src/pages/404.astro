@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import Button from '../components/Button.astro';
+---
+<Base
+  title="Page not found — Crieve Hall Bagel Co."
+  description="That page doesn't exist. Head back to the menu or come see us in Nashville."
+>
+  <section class="section">
+    <div class="container">
+      <h1 class="page-head__title h1--catering"><span class="highlight">Nothing here</span></h1>
+      <p class="page-head__lede" style="margin-top:28px">
+        That page doesn't exist — but the bagels do.
+      </p>
+      <div style="margin-top:40px;display:flex;gap:16px;flex-wrap:wrap">
+        <Button href="/menu/" external={false}>See the menu</Button>
+        <Button href="/" external={false}>Back home</Button>
+      </div>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,358 @@
+{
+  "url": "/contact",
+  "viewport": [
+    1440,
+    900
+  ],
+  "docHeight": 2063,
+  "header": {
+    "height": 220,
+    "position": "fixed",
+    "zIndex": "10",
+    "bg": "#000000 @0",
+    "innerBg": "#000000 @0",
+    "innerPadding": "0px 0px 0px 0px",
+    "innerMaxWidth": "none",
+    "logo": {
+      "rendered": "146x146",
+      "file": "Untitled+design+(8).png",
+      "natural": "1500x1500"
+    },
+    "classes": "bright-inverse header theme-col--primary"
+  },
+  "announcementBar": {
+    "height": 46,
+    "bg": "#1A1362",
+    "zIndex": "10000",
+    "text": "Our Inglewood location is NOW OPEN! Come see us at 3701 Gallatin Pike."
+  },
+  "footer": {
+    "height": 367,
+    "bg": "#000000 @0",
+    "paintedBg": "#F5F4F3 @0",
+    "wrapperPadding": "47.52px 47.52px",
+    "text": "",
+    "socialCount": 3,
+    "links": [
+      "(icon) -> https://www.instagram.com/crievehallbagelco/",
+      "(icon) -> https://www.youtube.com/@CrieveHallBagelCo/shorts",
+      "(icon) -> https://www.tiktok.com/@crievehallbagelco"
+    ]
+  },
+  "sections": [
+    {
+      "i": 0,
+      "height": 1004,
+      "themeClasses": [
+        "white-bold"
+      ],
+      "sectionBg": null,
+      "sectionBgMedia": null,
+      "wrapperPadding": "47.52px 0px 47.52px 0px",
+      "contentMaxWidth": "none",
+      "contentWidth": 1440,
+      "heading": "H3: Wanna say hi? We’d love to hear from you.",
+      "buttons": [],
+      "imgs": 2
+    },
+    {
+      "i": 1,
+      "height": 364,
+      "themeClasses": [
+        "white-bold"
+      ],
+      "sectionBg": null,
+      "sectionBgMedia": null,
+      "wrapperPadding": "47.52px 0px 47.52px 0px",
+      "contentMaxWidth": "none",
+      "contentWidth": 1440,
+      "heading": "H3: If you have a donation or sponsorship request",
+      "buttons": [
+        "Donation Request"
+      ],
+      "imgs": 0
+    },
+    {
+      "i": 2,
+      "height": 329,
+      "themeClasses": [
+        "white-bold"
+      ],
+      "sectionBg": null,
+      "sectionBgMedia": null,
+      "wrapperPadding": "47.52px 0px 47.52px 0px",
+      "contentMaxWidth": "none",
+      "contentWidth": 836,
+      "heading": "H3: Come See Us",
+      "buttons": [],
+      "imgs": 0
+    },
+    {
+      "i": 3,
+      "height": 367,
+      "themeClasses": [],
+      "sectionBg": null,
+      "sectionBgMedia": null,
+      "wrapperPadding": "47.52px 0px 47.52px 0px",
+      "contentMaxWidth": "none",
+      "contentWidth": 1440,
+      "heading": null,
+      "buttons": [],
+      "imgs": 1
+    }
+  ],
+  "typo": {
+    "h3": [
+      {
+        "text": "Wanna say hi? We’d love to hear from you.",
+        "fontFamily": "\"Roboto Slab\"",
+        "fontSize": "35.2px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "33.5104px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#1A1362",
+        "marginTop": "0px",
+        "marginBottom": "32px"
+      }
+    ],
+    "p": [
+      {
+        "text": "Our Inglewood location is NOW OPEN! Come see us at 3701",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#FFFFFF",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      },
+      {
+        "text": "",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#000000",
+        "marginTop": "16px",
+        "marginBottom": "0px"
+      }
+    ],
+    ".sqs-block-button-element": [
+      {
+        "text": "Donation Request",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "letterSpacing": "0.32px",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#FFFFFF",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      }
+    ],
+    ".header-nav-item a": [
+      {
+        "text": "Our Story",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#1A1362",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      }
+    ],
+    ".sqs-announcement-bar-text p": [
+      {
+        "text": "Our Inglewood location is NOW OPEN! Come see us at 3701",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#FFFFFF",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      }
+    ],
+    ".form-item .title": [
+      {
+        "text": "Name",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#000000",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      }
+    ],
+    "input": [
+      {
+        "text": "",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#000000",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      }
+    ],
+    "textarea": [
+      {
+        "text": "",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#000000",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      }
+    ],
+    "label": [
+      {
+        "text": "First Name(required)",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#000000",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      },
+      {
+        "text": "Email(required)",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#000000",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      }
+    ]
+  },
+  "colors": [
+    {
+      "hex": "#1A1362",
+      "count": 24,
+      "roles": {
+        "background": 3,
+        "text": 21
+      }
+    },
+    {
+      "hex": "#000000",
+      "count": 11,
+      "roles": {
+        "text": 7,
+        "border": 4
+      }
+    },
+    {
+      "hex": "#F5F4F3",
+      "count": 7,
+      "roles": {
+        "background": 7
+      }
+    },
+    {
+      "hex": "#FAFAFA",
+      "count": 5,
+      "roles": {
+        "background": 5
+      }
+    },
+    {
+      "hex": "#FFFFFF",
+      "count": 4,
+      "roles": {
+        "text": 4
+      }
+    },
+    {
+      "hex": "#90B09D",
+      "count": 1,
+      "roles": {
+        "background": 1
+      }
+    },
+    {
+      "hex": "#A9A9A9",
+      "count": 1,
+      "roles": {
+        "border": 1
+      }
+    }
+  ],
+  "imgs": [
+    {
+      "file": "Untitled+design+(8).png",
+      "natural": "1500x1500",
+      "rendered": "146x146",
+      "ratio": "1.000",
+      "objectFit": "fill",
+      "radius": "0px",
+      "alt": " Crieve Hall Bagel Co."
+    },
+    {
+      "file": "ContactUs.png",
+      "natural": "411x79",
+      "rendered": "411x80",
+      "ratio": "5.203",
+      "objectFit": "contain",
+      "radius": "0px",
+      "alt": "(empty)"
+    },
+    {
+      "file": "Screen+Shot+2023-01-12+at+4.47.17+PM.png",
+      "natural": "505x631",
+      "rendered": "505x514",
+      "ratio": "0.800",
+      "objectFit": "cover",
+      "radius": "0px",
+      "alt": "(empty)"
+    },
+    {
+      "file": "NEW+CHBC+no.png",
+      "natural": "176x176",
+      "rendered": "177x177",
+      "ratio": "1.000",
+      "objectFit": "contain",
+      "radius": "0px",
+      "alt": "(empty)"
+    }
+  ]
+}

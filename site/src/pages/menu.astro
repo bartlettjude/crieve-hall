@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import Button from '../components/Button.astro';
+import MenuDoc from '../components/MenuDoc.astro';
+import food from '../data/menu-food.json';
+import drink from '../data/menu-drink.json';
+
+const TOAST_PICKUP = 'https://www.toasttab.com/crievehallbagelco/v3/?mode=fulfillment';
+const UBER = 'https://www.ubereats.com/store/crieve-hall-bagel-co/oO5jzhwXWMaLjMuTCNBfbw';
+
+// Menu + MenuItem JSON-LD — impossible on the reference site, where every price
+// is a pixel inside a JPEG. This is a large organic-search win for a restaurant.
+const menuLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Menu',
+  name: 'Crieve Hall Bagel Co. Menu',
+  hasMenuSection: [food, drink].flatMap((m) =>
+    m.groups.map((g) => ({
+      '@type': 'MenuSection',
+      name: `${m.title} — ${g.title}`,
+      hasMenuItem: g.items.filter((i) => i.price).map((i) => ({
+        '@type': 'MenuItem',
+        name: i.name,
+        ...(i.desc ? { description: i.desc } : {}),
+        offers: { '@type': 'Offer', price: i.price, priceCurrency: 'USD' },
+      })),
+    }))
+  ),
+};
+---
+<Base
+  title="Menu — Crieve Hall Bagel Co."
+  description="Sourdough bagels boiled and baked fresh daily in Nashville. Bagelwiches, schmears, coffee and seasonal specials — see the full menu and prices."
+>
+  <script type="application/ld+json" set:html={JSON.stringify(menuLd)} slot="head" />
+
+  <section class="section">
+    <div class="container">
+      <div class="page-head">
+        <div class="page-head__copy">
+          <h1 class="page-head__title h1--menu"><span class="highlight">Daily Menu</span></h1>
+          <p class="page-head__lede">
+            All of our bagels are boiled and baked fresh daily using the highest quality
+            ingredients to produce the best sourdough delicacies just for you.
+          </p>
+        </div>
+        <!-- Both CTAs stack on the right, as on the reference. -->
+        <div class="page-head__cta page-head__cta--stack">
+          <Button href={TOAST_PICKUP}>Order Pick Up</Button>
+          <Button href={UBER}>Order Uber Eats Delivery</Button>
+        </div>
+      </div>
+
+      <!-- Every item, price and allergen note below is live text. On the
+           reference site all of it is locked inside two JPEGs. -->
+      <div class="menu-doc">
+        <MenuDoc menu={food}  art={{ src: 'menu-food-art.png',  alt: 'The printed food menu, illustrated' }} />
+        <MenuDoc menu={drink} art={{ src: 'menu-drink-art.png', alt: 'The printed drink menu, illustrated' }} />
+      </div>
+    </div>
+  </section>
+</Base>

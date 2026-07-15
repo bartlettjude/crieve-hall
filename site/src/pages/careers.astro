@@ -1,0 +1,37 @@
+---
+import Base from '../layouts/Base.astro';
+import Button from '../components/Button.astro';
+import Img from '../components/Img.astro';
+---
+<Base
+  title="Careers — Crieve Hall Bagel Co."
+  description="Join the team at Crieve Hall Bagel Co. in Nashville. We're always looking for positive team players. All applicants must be at least 18."
+>
+  <section class="section">
+    <div class="container">
+      <div class="page-head">
+        <div class="page-head__copy">
+          <h1 class="page-head__title h1--careers"><span class="highlight">Join Our Team</span></h1>
+          <p class="page-head__lede">
+            Thank you for taking an interest in working for Crieve Hall Bagel Co.!
+          </p>
+          <p class="page-head__note">
+            We are always looking for amazing people to join our team. It is important to us that
+            you are a positive team player.
+          </p>
+          <p class="page-head__note">*All applicants must be at least 18 years old.</p>
+        </div>
+        <div class="page-head__cta">
+          <Button href="https://forms.gle/RfVBr5M6fLe9odm49">Apply Now</Button>
+        </div>
+      </div>
+
+      <Img
+        style="margin-top:64px;width:100%;height:auto"
+        src="careers.jpg"
+        alt="The Crieve Hall Bagel Co. team behind the counter during a morning shift"
+        widths={[750, 1115]}
+      />
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,23 @@
+---
+import Icon from './Icon.astro';
+import Img from './Img.astro';
+
+// C10 — seal + 3 BLACK icons, zero text. No copyright, no nav, no legal links.
+const SOCIAL = [
+  { name: 'instagram' as const, href: 'https://www.instagram.com/crievehallbagelco/', label: 'Instagram' },
+  { name: 'youtube'   as const, href: 'https://www.youtube.com/@CrieveHallBagelCo/shorts', label: 'YouTube' },
+  { name: 'tiktok'    as const, href: 'https://www.tiktok.com/@crievehallbagelco', label: 'TikTok' },
+];
+---
+<footer class="footer">
+  <div class="container footer__inner">
+    <Img class="footer__seal" src="seal-footer.png" alt="" sizes="177px" widths={[177, 354]} transparent />
+    <div class="footer__social">
+      {SOCIAL.map((s) => (
+        <a href={s.href} target="_blank" rel="noopener" aria-label={`${s.label} (opens in a new tab)`}>
+          <Icon name={s.name} />
+        </a>
+      ))}
+    </div>
+  </div>
+</footer>

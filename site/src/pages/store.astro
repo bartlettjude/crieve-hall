@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+
+// The store is empty on the reference site — it renders "No results found".
+// There is no product grid to copy, so the empty state is built from the
+// card-less, shadow-less, square-cornered rules that govern everything else.
+---
+<Base
+  title="Store — Crieve Hall Bagel Co."
+  description="Bagels, subscriptions, holiday pre-orders and more from Crieve Hall Bagel Co."
+>
+  <section class="section">
+    <div class="container">
+      <h1 class="page-head__title h1--store"><span class="highlight">Shop CHBCo.</span></h1>
+      <p class="page-head__lede" style="margin-top:28px;color:var(--chb-sage)">
+        Bagels, Subscriptions, Holiday Pre-Orders and more!
+      </p>
+
+      <nav class="store__cats" aria-label="Product categories">
+        <ul><li><a href="/store/" aria-current="page">Pre-Orders</a></li></ul>
+      </nav>
+
+      <div class="store__empty">
+        <p style="font-family:var(--font-heading);font-size:28px">Nothing in the shop right now.</p>
+        <p>Pre-orders open up around the holidays. In the meantime, you can
+          <a href="/menu/" style="text-decoration:underline">see the menu</a> or
+          <a href="/catering/" style="text-decoration:underline">order catering</a>.</p>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .store__cats { margin-top: 40px; }
+  .store__cats a { font-size: 16px; text-decoration: none; }
+  .store__cats a[aria-current="page"] {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-repeat: repeat-x;
+    background-size: 1px 1px;
+    background-position: 0 calc(100% - 0.1em);
+  }
+</style>

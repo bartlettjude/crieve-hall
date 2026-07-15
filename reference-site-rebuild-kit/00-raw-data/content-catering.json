@@ -1,0 +1,29 @@
+{
+  "path": "/catering",
+  "title": "Catering — Crieve Hall Bagel Co.",
+  "metaDesc": null,
+  "ogTitle": "Catering —  Crieve Hall Bagel Co.",
+  "ogImage": null,
+  "h1Count": 1,
+  "content": [
+    "[h1] Catering",
+    "[h3] Let us cater your next event with our delicious, fresh bagels made with whole ingredients.",
+    "[h3] We require 48 hours notice.",
+    "[BUTTON] Order Catering",
+    "[p] Bagel Box",
+    "[p] Veggie Bagelwich Box",
+    "[p] Fig and Pig Bagelwich Box",
+    "[p] 20 or 40 oz Lox Tray",
+    "[p] Pop Tart",
+    "[p] Variety Box",
+    "[p] Breakfast Bagelwich Box",
+    "[p] Lox Bagelwich Box",
+    "[p] T.B.A. Bagelwich Box",
+    "[p] Snack Box with a Variety of Schmear",
+    "[p] Mini Cinnamon Rolls",
+    "[p] Scones Box"
+  ],
+  "links": [
+    "Order Catering -> https://docs.google.com/forms/d/e/1FAIpQLSdEJg1JZJv5NGpeHncGMFNyyVcJh0UXFak9RGN9jrWuazsKmQ/viewform"
+  ]
+}

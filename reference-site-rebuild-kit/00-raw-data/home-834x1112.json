@@ -1,0 +1,587 @@
+{
+  "url": "/",
+  "viewport": [
+    834,
+    1112
+  ],
+  "docHeight": 4876,
+  "header": {
+    "height": 283,
+    "position": "fixed",
+    "zIndex": "10",
+    "bg": "#000000 @0",
+    "innerBg": "#000000 @0",
+    "innerPadding": "0px 0px 0px 0px",
+    "innerMaxWidth": "none",
+    "logo": {
+      "rendered": "0x0",
+      "file": "Untitled+design+(8).png",
+      "natural": "1500x1500"
+    },
+    "classes": "bright-inverse header theme-col--primary"
+  },
+  "announcementBar": {
+    "height": 37,
+    "bg": "#1A1362",
+    "zIndex": "10000",
+    "text": "Our Inglewood location is NOW OPEN! Come see us at 3701 Gallatin Pike."
+  },
+  "footer": {
+    "height": 367,
+    "bg": "#000000 @0",
+    "paintedBg": "#F5F4F3 @0",
+    "wrapperPadding": "36.696px 36.696px",
+    "text": "",
+    "socialCount": 3,
+    "links": [
+      "(icon) -> https://www.instagram.com/crievehallbagelco/",
+      "(icon) -> https://www.youtube.com/@CrieveHallBagelCo/shorts",
+      "(icon) -> https://www.tiktok.com/@crievehallbagelco"
+    ]
+  },
+  "sections": [
+    {
+      "i": 0,
+      "height": 1373,
+      "themeClasses": [],
+      "sectionBg": null,
+      "sectionBgMedia": null,
+      "wrapperPadding": "0px 0px 0px 0px",
+      "contentMaxWidth": "none",
+      "contentWidth": 834,
+      "heading": null,
+      "buttons": [
+        "TOAST ONLINE ORDERING PICK UP AND DELIVE",
+        "Order UBEREATS TROUSDALE",
+        "Order UBEREATS INGLEWOOD",
+        "Order DOORDASH INGLEWOOD",
+        "Order Catering"
+      ],
+      "imgs": 2
+    },
+    {
+      "i": 1,
+      "height": 365,
+      "themeClasses": [
+        "white"
+      ],
+      "sectionBg": null,
+      "sectionBgMedia": null,
+      "wrapperPadding": "0px 0px 0px 0px",
+      "contentMaxWidth": "none",
+      "contentWidth": 834,
+      "heading": null,
+      "buttons": [],
+      "imgs": 1
+    },
+    {
+      "i": 2,
+      "height": 358,
+      "themeClasses": [
+        "dark-bold"
+      ],
+      "sectionBg": null,
+      "sectionBgMedia": null,
+      "wrapperPadding": "11.12px 0px 11.12px 0px",
+      "contentMaxWidth": "none",
+      "contentWidth": 834,
+      "heading": "H2: Hey, Bagel Lovers!",
+      "buttons": [],
+      "imgs": 1
+    },
+    {
+      "i": 3,
+      "height": 945,
+      "themeClasses": [
+        "white"
+      ],
+      "sectionBg": null,
+      "sectionBgMedia": null,
+      "wrapperPadding": "0px 0px 0px 0px",
+      "contentMaxWidth": "none",
+      "contentWidth": 834,
+      "heading": "H2: \"Um, they’re INCREDIBLE. My husband and I are",
+      "buttons": [],
+      "imgs": 1
+    },
+    {
+      "i": 4,
+      "height": 734,
+      "themeClasses": [
+        "bright"
+      ],
+      "sectionBg": null,
+      "sectionBgMedia": null,
+      "wrapperPadding": "73.392px 0px 73.392px 0px",
+      "contentMaxWidth": "none",
+      "contentWidth": 834,
+      "heading": "H1: Come See Us",
+      "buttons": [],
+      "imgs": 21
+    },
+    {
+      "i": 5,
+      "height": 734,
+      "themeClasses": [
+        "bright"
+      ],
+      "sectionBg": null,
+      "sectionBgMedia": null,
+      "wrapperPadding": "73.392px 0px 73.392px 0px",
+      "contentMaxWidth": "none",
+      "contentWidth": 834,
+      "heading": null,
+      "buttons": [],
+      "imgs": 0
+    },
+    {
+      "i": 6,
+      "height": 367,
+      "themeClasses": [],
+      "sectionBg": null,
+      "sectionBgMedia": null,
+      "wrapperPadding": "36.696px 0px 36.696px 0px",
+      "contentMaxWidth": "none",
+      "contentWidth": 834,
+      "heading": null,
+      "buttons": [],
+      "imgs": 1
+    }
+  ],
+  "typo": {
+    "h1": [
+      {
+        "text": "Come See Us",
+        "fontFamily": "\"Roboto Slab\"",
+        "fontSize": "46.024px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "40.5011px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#FFFFFF",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Hey, Bagel Lovers!",
+        "fontFamily": "\"Roboto Slab\"",
+        "fontSize": "28.0096px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "28.0096px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#1A1362",
+        "marginTop": "0px",
+        "marginBottom": "16px"
+      },
+      {
+        "text": "\"Um, they’re INCREDIBLE. My husband and I are blown awa",
+        "fontFamily": "\"Roboto Slab\"",
+        "fontSize": "36.016px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "33.4228px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#1A1362",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      }
+    ],
+    "p": [
+      {
+        "text": "Our Inglewood location is NOW OPEN! Come see us at 3701",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "16.25px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#FFFFFF",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      },
+      {
+        "text": "Stay informed with our latest offers, updates, seasonal",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#1A1362",
+        "marginTop": "0px",
+        "marginBottom": "16px"
+      },
+      {
+        "text": "Don’t worry, we aren’t spammers and never sell your inf",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#1A1362",
+        "marginTop": "-32px",
+        "marginBottom": "0px"
+      },
+      {
+        "text": "Amanda J.",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "20.0032px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "25.004px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#1A1362",
+        "marginTop": "16px",
+        "marginBottom": "16px"
+      },
+      {
+        "text": "Crieve Hall",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#FFFFFF",
+        "marginTop": "0px",
+        "marginBottom": "16px"
+      }
+    ],
+    ".sqs-block-button-element": [
+      {
+        "text": "TOAST ONLINE ORDERING PICK UP AND DELIVERY",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "letterSpacing": "0.32px",
+        "lineHeight": "normal",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#FFFFFF",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      }
+    ],
+    ".sqs-announcement-bar-text p": [
+      {
+        "text": "Our Inglewood location is NOW OPEN! Come see us at 3701",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "16.25px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#FFFFFF",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      }
+    ],
+    "input": [
+      {
+        "text": "",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "19.2px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#000000",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      }
+    ],
+    ".list-item-content__title": [
+      {
+        "text": "\"Um, they’re INCREDIBLE. My husband and I are blown awa",
+        "fontFamily": "\"Roboto Slab\"",
+        "fontSize": "36.016px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "33.4228px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#1A1362",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      }
+    ],
+    ".list-item-content__description": [
+      {
+        "text": "Amanda J.",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "20.0032px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#1A1362",
+        "marginTop": "40.0312px",
+        "marginBottom": "0px"
+      }
+    ]
+  },
+  "colors": [
+    {
+      "hex": "#FFFFFF",
+      "count": 33,
+      "roles": {
+        "text": 29,
+        "background": 4
+      }
+    },
+    {
+      "hex": "#1A1362",
+      "count": 25,
+      "roles": {
+        "background": 3,
+        "text": 22
+      }
+    },
+    {
+      "hex": "#90B09D",
+      "count": 13,
+      "roles": {
+        "background": 13
+      }
+    },
+    {
+      "hex": "#000000",
+      "count": 6,
+      "roles": {
+        "text": 3,
+        "background": 3
+      }
+    },
+    {
+      "hex": "#F5F4F3",
+      "count": 5,
+      "roles": {
+        "background": 4,
+        "text": 1
+      }
+    },
+    {
+      "hex": "#F5F5F5",
+      "count": 4,
+      "roles": {
+        "background": 4
+      }
+    },
+    {
+      "hex": "#F0F4F5",
+      "count": 2,
+      "roles": {
+        "background": 2
+      }
+    },
+    {
+      "hex": "#E5E3DF",
+      "count": 1,
+      "roles": {
+        "background": 1
+      }
+    },
+    {
+      "hex": "#1A73E8",
+      "count": 1,
+      "roles": {
+        "border": 1
+      }
+    },
+    {
+      "hex": "#E6E6E6",
+      "count": 1,
+      "roles": {
+        "background": 1
+      }
+    }
+  ],
+  "imgs": [
+    {
+      "file": "Untitled+design+(8).png",
+      "natural": "1500x1500",
+      "rendered": "146x146",
+      "ratio": "1.000",
+      "objectFit": "fill",
+      "radius": "0px",
+      "alt": " Crieve Hall Bagel Co."
+    },
+    {
+      "file": "CrieveHallBCo_HomePage_3_top-hero-image_only.jpg",
+      "natural": "834x1015",
+      "rendered": "834x1373",
+      "ratio": "0.822",
+      "objectFit": "cover",
+      "radius": "0px",
+      "alt": "(empty)"
+    },
+    {
+      "file": "image-asset.png",
+      "natural": "298x154",
+      "rendered": "298x155",
+      "ratio": "1.935",
+      "objectFit": "contain",
+      "radius": "0px",
+      "alt": "(empty)"
+    },
+    {
+      "file": "image-asset.jpeg",
+      "natural": "834x383",
+      "rendered": "834x365",
+      "ratio": "2.178",
+      "objectFit": "cover",
+      "radius": "0px",
+      "alt": "(empty)"
+    },
+    {
+      "file": "NEW_CHBC_vector_blue.png",
+      "natural": "195x195",
+      "rendered": "195x195",
+      "ratio": "1.000",
+      "objectFit": "contain",
+      "radius": "0px",
+      "alt": "(empty)"
+    },
+    {
+      "file": "CrieveHallBCo_HomePage_3+(1).jpg",
+      "natural": "834x1205",
+      "rendered": "834x945",
+      "ratio": "0.692",
+      "objectFit": "cover",
+      "radius": "0px",
+      "alt": "(empty)"
+    },
+    {
+      "file": "cover-pages-map-marker-pin-dark-2x.png",
+      "natural": "48x64",
+      "rendered": "24x32",
+      "ratio": "0.750",
+      "objectFit": "fill",
+      "radius": "0px",
+      "alt": "(empty)"
+    },
+    {
+      "file": "vt",
+      "natural": "256x256",
+      "rendered": "256x256",
+      "ratio": "1.000",
+      "objectFit": "fill",
+      "radius": "0px",
+      "alt": "(empty)"
+    },
+    {
+      "file": "vt",
+      "natural": "256x256",
+      "rendered": "256x256",
+      "ratio": "1.000",
+      "objectFit": "fill",
+      "radius": "0px",
+      "alt": "(empty)"
+    },
+    {
+      "file": "vt",
+      "natural": "256x256",
+      "rendered": "256x256",
+      "ratio": "1.000",
+      "objectFit": "fill",
+      "radius": "0px",
+      "alt": "(empty)"
+    },
+    {
+      "file": "vt",
+      "natural": "256x256",
+      "rendered": "256x256",
+      "ratio": "1.000",
+      "objectFit": "fill",
+      "radius": "0px",
+      "alt": "(empty)"
+    },
+    {
+      "file": "vt",
+      "natural": "256x256",
+      "rendered": "256x256",
+      "ratio": "1.000",
+      "objectFit": "fill",
+      "radius": "0px",
+      "alt": "(empty)"
+    },
+    {
+      "file": "vt",
+      "natural": "256x256",
+      "rendered": "256x256",
+      "ratio": "1.000",
+      "objectFit": "fill",
+      "radius": "0px",
+      "alt": "(empty)"
+    },
+    {
+      "file": "transparent.png",
+      "natural": "1x1",
+      "rendered": "64x80",
+      "ratio": "1.000",
+      "objectFit": "fill",
+      "radius": "0px",
+      "alt": "(empty)"
+    },
+    {
+      "file": "svg>",
+      "natural": "150x150",
+      "rendered": "28x28",
+      "ratio": "1.000",
+      "objectFit": "fill",
+      "radius": "0px",
+      "alt": "(empty)"
+    },
+    {
+      "file": "svg>",
+      "natural": "150x150",
+      "rendered": "28x28",
+      "ratio": "1.000",
+      "objectFit": "fill",
+      "radius": "0px",
+      "alt": "(empty)"
+    },
+    {
+      "file": "svg>",
+      "natural": "300x126",
+      "rendered": "66x26",
+      "ratio": "2.381",
+      "objectFit": "fill",
+      "radius": "0px",
+      "alt": "Google"
+    },
+    {
+      "file": "svg>",
+      "natural": "240x150",
+      "rendered": "14x9",
+      "ratio": "1.600",
+      "objectFit": "fill",
+      "radius": "0px",
+      "alt": "(empty)"
+    },
+    {
+      "file": "NEW+CHBC+no.png",
+      "natural": "0x0",
+      "rendered": "126x126",
+      "ratio": 0,
+      "objectFit": "contain",
+      "radius": "0px",
+      "alt": "(empty)"
+    }
+  ]
+}

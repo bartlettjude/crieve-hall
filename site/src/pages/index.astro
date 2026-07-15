@@ -1,0 +1,98 @@
+---
+import Base from '../layouts/Base.astro';
+import Button from '../components/Button.astro';
+import Img from '../components/Img.astro';
+import TestimonialCarousel from '../components/TestimonialCarousel.astro';
+import LocationBlock from '../components/LocationBlock.astro';
+import locations from '../data/locations.json';
+
+// theme="white" -> sage buttons. Every inner page is white-bold -> navy.
+const TOAST    = 'https://order.toasttab.com/online/locations/6179a695-ab82-4a69-983e-ba16eab0e224/default';
+const UBER_TR  = 'https://www.ubereats.com/store/crieve-hall-bagel-co/oO5jzhwXWMaLjMuTCNBfbw';
+const UBER_IN  = 'https://www.ubereats.com/store/crieve-hall-bagel-co-inglewood/IezomIVLXiCCIQU4YK2DCQ';
+const DOORDASH = 'https://www.doordash.com/store/crieve-hall-bagel-co-inglewood-(3701-gallatin-pike)-nashville-43384177/108694946/';
+const CATERING = 'https://docs.google.com/forms/d/e/1FAIpQLSdEJg1JZJv5NGpeHncGMFNyyVcJh0UXFak9RGN9jrWuazsKmQ/viewform';
+---
+<Base
+  title="Crieve Hall Bagel Co."
+  description="Homemade sourdough bagels delivered fresh to your doorstep in South Nashville."
+  theme="white"
+>
+  <!-- C5 — Hero. The wordmark stays artwork: its tagline uses a transitional
+       serif that isn't Roboto Slab, and the sage bar behind BAGELS clips the
+       baseline. Shipped with an accessible name rather than alt="". -->
+  <section class="hero">
+    <!-- The LCP element. A CSS background-image can't be optimised or
+         preloaded, so the hero photo is a real element behind the content. -->
+    <Img
+      class="hero__bg"
+      src="hero.jpg"
+      alt=""
+      sizes="100vw"
+      widths={[750, 1100, 1440, 1920, 2500]}
+      eager
+    />
+
+    <div class="container hero__inner">
+      <Img
+        class="hero__wordmark"
+        src="hero-wordmark.png"
+        alt="Sourdough Bagels — Boiled &amp; Baked Fresh Daily"
+        role="img"
+        sizes="411px"
+        widths={[411, 822]}
+        transparent
+        eager
+      />
+
+      <!-- ALL CAPS is typed, not text-transformed. The tone guide reserves it for
+           exactly three things: the wordmark, the order buttons, and menu art. -->
+      <Button href={TOAST} class="hero__btn--toast">TOAST ONLINE ORDERING PICK UP AND DELIVERY</Button>
+
+      <div class="hero__row">
+        <Button href={UBER_TR} class="hero__btn--uber">Order UBEREATS TROUSDALE</Button>
+        <Button href={UBER_IN} class="hero__btn--uber">Order UBEREATS INGLEWOOD</Button>
+      </div>
+
+      <Button href={DOORDASH} class="hero__btn--wide">Order DOORDASH INGLEWOOD</Button>
+      <Button href={CATERING} class="hero__btn--wide">Order Catering</Button>
+    </div>
+  </section>
+
+  <!-- C6 — full-bleed band. All type is inside the JPEG; zero DOM text. -->
+  <section class="band">
+    <Img
+      src="schmear-band.jpg"
+      alt="Schmears? We got all kinds. — stamped SCHMEAR KINDNESS"
+      sizes="100vw"
+      widths={[750, 1100, 1440, 2000]}
+    />
+  </section>
+
+  <!-- C7 — Newsletter -->
+  <section class="newsletter theme-dark-bold">
+    <div class="container newsletter__inner">
+      <Img class="newsletter__seal" src="seal-navy.png" alt="" sizes="269px" widths={[269, 538]} transparent />
+
+      <div>
+        <h2 class="newsletter__title">Hey, Bagel Lovers!</h2>
+        <p class="newsletter__body">Stay informed with our latest offers, updates, seasonal treats, and more.</p>
+
+        <form class="newsletter__form" name="newsletter" method="post" action="#">
+          <label class="visually-hidden" for="nl-email">Email Address</label>
+          <input class="newsletter__input" id="nl-email" name="email" type="email" placeholder="Email Address" required />
+          <button class="newsletter__submit" type="submit">Sign Up</button>
+        </form>
+
+        <p class="newsletter__disclaimer">Don't worry, we aren't spammers and never sell your information to 3rd parties.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- C8 -->
+  <TestimonialCarousel />
+
+  <!-- C9 — two sage sections read as one panel; the h1 sits only on the first -->
+  <LocationBlock location={locations[0]} heading="Come See Us" />
+  <LocationBlock location={locations[1]} />
+</Base>

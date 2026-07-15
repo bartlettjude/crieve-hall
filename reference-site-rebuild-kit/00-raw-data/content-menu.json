@@ -1,0 +1,19 @@
+{
+  "path": "/menu",
+  "title": "MENU — Crieve Hall Bagel Co.",
+  "metaDesc": null,
+  "ogTitle": "MENU —  Crieve Hall Bagel Co.",
+  "ogImage": null,
+  "h1Count": 1,
+  "content": [
+    "[h1] Daily Menu",
+    "[h3] All of our bagels are boiled and baked fresh daily using the highest quality ingredients to produce the best sourdough delicacies just for you.",
+    "[BUTTON] Order Pick Up",
+    "[BUTTON] Order Uber Eats Delivery"
+  ],
+  "links": [
+    "Order Pick Up -> https://www.toasttab.com/crievehallbagelco/v3/?mode=fulfillment",
+    "Order Uber Eats Delivery -> https://www.ubereats.com/store/crieve-hall-bagel-co/oO5jzhwXWMaLjMuTCNBfbw?diningMode=PICKUP&utm_campaign=place-action-link-grocohol&utm_medium=organic&utm_source=google",
+    "(icon) -> https://order.toasttab.com/online/locations/6179a695-ab82-4a69-983e-ba16eab0e224/default"
+  ]
+}

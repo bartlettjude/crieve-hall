@@ -1,0 +1,92 @@
+{
+  "title": "Food Menu",
+  "note": "All bagelwiches come with your choice of sourdough bagel. Ask us about our housemade sourdough cinnamon rolls.",
+  "groups": [
+    {
+      "title": "The Basics",
+      "note": "Schmear pricing runs plain / specialty / vegan.",
+      "items": [
+        { "name": "Single Bagel", "price": "$2.75" },
+        { "name": "3oz Schmear", "price": "$2 / $2.50 / $3.65" },
+        { "name": "8oz Schmear", "price": "$6 / $6.50 / $8.50" }
+      ]
+    },
+    {
+      "title": "Bulk",
+      "note": "We do not slice bulk orders.",
+      "items": [
+        { "name": "Half Dozen", "price": "$15" },
+        { "name": "Baker's Dozen", "price": "$25" }
+      ]
+    },
+    {
+      "title": "Build Your Own",
+      "items": [
+        { "name": "1. Pick your sourdough bagel flavor" },
+        { "name": "2. Pick your schmear flavor" },
+        { "name": "3. Pick your add-ons" }
+      ]
+    },
+    {
+      "title": "Add-ons — Protein",
+      "items": [
+        { "name": "Egg", "price": "$2.50" },
+        { "name": "Bacon", "price": "$2.50" },
+        { "name": "Pork Sausage", "price": "$2" },
+        { "name": "Chicken Sausage", "price": "$2" },
+        { "name": "Vegan Sausage", "price": "$2.25" },
+        { "name": "Lox 3oz / 8oz", "price": "$5 / $12" },
+        { "name": "Chicken Salad", "price": "$3.50 / $9.25" }
+      ]
+    },
+    {
+      "title": "Add-ons — Veggies",
+      "items": [
+        { "name": "Arugula", "price": "$0.35" },
+        { "name": "Red Onion", "price": "$0.35" },
+        { "name": "Tomato", "price": "$0.35" },
+        { "name": "Capers", "price": "$0.35" },
+        { "name": "Cucumber", "price": "$0.35" },
+        { "name": "Hashbrown", "price": "$2" }
+      ]
+    },
+    {
+      "title": "Add-ons — Spreads",
+      "items": [
+        { "name": "Butter", "price": "$1.25" },
+        { "name": "Avocado Spread", "price": "$2.25" },
+        { "name": "Mayo", "price": "$0.75" },
+        { "name": "Chipotle Mayo", "price": "$0.75" },
+        { "name": "Fig Jam", "price": "$2.50" },
+        { "name": "Balsamic Glaze", "price": "$0.75" }
+      ]
+    },
+    {
+      "title": "Add-ons — Cheese",
+      "items": [
+        { "name": "Cheddar", "price": "$1.25" },
+        { "name": "Provolone", "price": "$1.25" },
+        { "name": "Swiss", "price": "$1.25" },
+        { "name": "Whipped Feta", "price": "$2" }
+      ]
+    },
+    {
+      "title": "Seasonal Bagelwiches",
+      "items": [
+        { "name": "Gettin' Chicky With It", "price": "$12", "desc": "House-made chicken salad & tomato." },
+        { "name": "Capre-Say No More", "price": "$10", "desc": "Heirloom tomato, mozzarella, basil, balsamic, olive oil & sea salt." }
+      ]
+    },
+    {
+      "title": "Signature Bagelwiches",
+      "items": [
+        { "name": "Big Boi", "price": "$11", "desc": "All your favorites, but double — farm fresh bacon, egg & cheese." },
+        { "name": "Fig & Pig", "price": "$10", "desc": "House-made whipped feta & fig jam, along with bacon & arugula." },
+        { "name": "Da Werks", "price": "$12", "desc": "Lox, tomato, cucumber, red onion, capers & chive schmear." },
+        { "name": "The Loretta", "price": "$11", "desc": "A cross town classic, if you know you know. Bacon, hashbrown, egg, provolone, veggie mix (onion, green pepper & tomato), mayo & seasoning salt." },
+        { "name": "Morning Mashup", "price": "$12", "desc": "Maple walnut schmear, pork sausage, egg, and a drizzle of maple syrup." }
+      ]
+    }
+  ],
+  "legend": "Consuming raw or undercooked eggs may increase your risk of foodborne illness, especially if you have a medical condition."
+}

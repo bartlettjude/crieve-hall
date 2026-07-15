@@ -1,0 +1,382 @@
+/* ============================================================================
+   Crieve Hall Bagel Co. — Design Tokens
+   Extracted from https://www.crievehallbagel.co/ on 2026-07-09.
+
+   Every value here was read from getComputedStyle() on the live DOM and, where
+   noted, cross-checked against raw pixels sampled from rendered screenshots.
+   Nothing in this file was estimated by eye.
+
+   Reference viewports: 1440x900 desktop | 834x1112 tablet | 390x844 mobile
+   ========================================================================== */
+
+:root {
+
+  /* ---------------------------------------------------------------------
+     1. PALETTE SEEDS
+     Squarespace generates the theme from five HSL seeds. These are canonical.
+     --------------------------------------------------------------------- */
+  --chb-navy:  #1A1362;   /* accent      hsl(245.32 67.52% 22.94%) */
+  --chb-sage:  #90B09D;   /* lightAccent hsl(144.38 16.84% 62.75%) */
+  --chb-red:   #C2202B;   /* darkAccent  hsl(355.93 71.68% 44.31%)
+                             DECLARED IN THE THEME, PAINTED NOWHERE. */
+  --chb-paper: #F5F4F3;   /* white       hsl(30 9.09% 95.69%) — warm off-white */
+  --chb-black: #000000;
+
+  /* ---------------------------------------------------------------------
+     2. SEMANTIC COLOUR
+     --------------------------------------------------------------------- */
+  --color-background:        #FFFFFF;   /* true page ground; shows through the footer */
+  --color-background-header: #F5F4F3;
+  --color-background-cool:   #F0F4F5;   /* newsletter + testimonial bands (hue 192) */
+  --color-background-sage:   #90B09D;   /* "Come See Us" panels */
+  --color-background-field:  #FAFAFA;   /* contact form inputs */
+
+  --color-text:            #1A1362;
+  --color-text-inverse:    #FFFFFF;
+  --color-text-menu:       #000000;     /* mobile menu links are BLACK, not navy */
+  --color-text-field:      #000000;
+
+  --color-primary:   #1A1362;           /* ink */
+  --color-secondary: #90B09D;           /* paint / interaction */
+
+  --color-announce-bg:             #1A1362;
+  --color-announce-text:           #FFFFFF;
+  --color-announce-bg-menu-open:   #000000;   /* re-themes when the burger opens */
+  --color-announce-text-menu-open: #F5F4F3;
+
+  /* Buttons are THEME-SCOPED. Never hard-code a button fill; set
+     --color-button-bg per section. See 05-buttons-and-ctas.md §5.1. */
+  --color-button-bg-default:    #90B09D;  /* no theme class, and `white` theme */
+  --color-button-bg-white-bold: #1A1362;  /* every inner page */
+  --color-button-bg-dark-bold:  #1A1362;
+  --color-button-bg-bright:     #FFFFFF;  /* sage panels (unused today) */
+  --color-button-text:          #FFFFFF;  /* WARNING: 2.36:1 on sage — fails WCAG AA */
+  --color-button-text-a11y:     #1A1362;  /* 6.76:1 on sage — the recommended fix */
+
+  --color-newsletter-bg:   #90B09D;
+  --color-newsletter-text: #F5F4F3;      /* NOT pure white */
+
+  --color-icon:            #1A1362;      /* header glyphs */
+  --color-icon-footer:     #000000;      /* footer glyphs — genuinely different */
+  --color-icon-hover-bg:   #90B09D;
+  --color-icon-hover-fg:   #FFFFFF;
+
+  --color-border-field:    #000000;      /* the site's ONLY real CSS border */
+  --color-focus-outline:   #000000;      /* 2px solid, form fields */
+
+  /* Pop-up: Squarespace stock chrome, off-brand. Reproduce only for fidelity. */
+  --color-popup-panel:  #EFE1D2;
+  --color-popup-scrim:  rgba(0, 0, 0, 0.21);
+  --color-popup-title:  #1A1A1A;
+  --color-popup-body:   #333333;
+  --color-popup-button: #000000;
+  --color-popup-close:  #ABABAB;
+
+  /* ---------------------------------------------------------------------
+     3. TYPOGRAPHY
+     Two faces, split strictly: Roboto Slab = voice, Helvetica Neue = information.
+     The body face is a SYSTEM STACK — it renders Arial on Windows/Android.
+     --------------------------------------------------------------------- */
+  --font-heading: "Roboto Slab", Georgia, "Times New Roman", serif;
+  --font-body:    "Helvetica Neue", Arial, Helvetica, sans-serif;
+  --font-popup:   "Roboto", "Helvetica Neue", Arial, sans-serif;
+
+  --base-font-size: 16px;
+
+  --fw-regular: 400;
+  --fw-bold:    700;   /* buttons + pop-up title. Nothing else on the site is bold. */
+
+  /* Size-value tokens. Feed these into the fluid formulas below. */
+  --heading-1-size-value: 4;
+  --heading-2-size-value: 2.8;
+  --heading-3-size-value: 2.2;
+  --heading-4-size-value: 1;
+  --normal-text-size-value: 1;
+  --small-text-size-value:  1;
+  --large-text-size-value:  1.5;
+
+  /* line-height = 1em * (1 + (1 - V) / 25) */
+  --lh-heading-1: 0.88;
+  --lh-heading-2: 0.928;
+  --lh-heading-3: 0.952;
+  --lh-heading-4: 1;
+  --lh-body:      1.25;   /* 20px on 16px — deliberately tight */
+
+  --ls-body:   normal;
+  --ls-button: 0.02em;    /* 0.32px @16px — the ONLY tracked text on the site */
+
+  /* ---------------------------------------------------------------------
+     4. LAYOUT
+     --------------------------------------------------------------------- */
+  --max-page-width:       1115px;   /* 24 cols x 35.9166px + 23 gaps x 11px */
+  --grid-columns-desktop: 24;
+  --grid-columns-mobile:  8;
+  --grid-gap:             11px;
+  --site-gutter-desktop:  0vw;
+  --site-gutter-mobile:   6vw;
+
+  /* Section rhythm scales with vmax (the LARGER viewport axis), not vw.
+     Verified constant to 3 decimal places across five viewport shapes. */
+  --space-section-desktop: 6.6vmax;   /*  95.04px @1440x900 */
+  --space-section-mobile:  6.6vmax;   /*  55.70px @390x844  */
+  --space-section-small:   3.3vmax;   /*  47.52px @1440x900 — footer */
+
+  --header-logo-height:        146px;
+  --header-logo-height-mobile:  64px;
+  --header-vert-padding:         1vw;
+  --header-vert-padding-mobile:  6vw;
+  --header-height-desktop:     220px;  /* 146 + 2*14.4 + 46 */
+  --header-height-mobile:      164px;
+  --announcement-bar-height:    46px;  /* 37px tablet, 53px mobile (wraps) */
+
+  --z-header:       10;
+  --z-announcement: 10000;
+  --z-popup:        11000;
+
+  /* ---------------------------------------------------------------------
+     5. RADII — square everything, circles only for the seal and icon buttons
+     --------------------------------------------------------------------- */
+  --radius-button:      0;
+  --radius-image:       0;
+  --radius-field:       0;
+  --radius-section:     0;
+  --radius-popup:       0;
+  --radius-icon-button: 48px;   /* -> circle */
+  --radius-arrow:       50%;
+
+  /* ---------------------------------------------------------------------
+     6. SHADOWS & RINGS
+     The site has exactly ONE box-shadow, on the pop-up. Everything else
+     that looks like a border is an inset ring or a painted gradient.
+     --------------------------------------------------------------------- */
+  --shadow-button:  none;
+  --shadow-image:   none;
+  --shadow-section: none;
+  --shadow-popup:   2px 2px 20px 0 rgba(121, 121, 121, 0.17);
+
+  --ring-icon:   inset 0 0 0 1px #1A1362;   /* header social + cart */
+  --border-field: 1px solid #000000;
+
+  /* ---------------------------------------------------------------------
+     7. MOTION
+     Global animations are DISABLED on the reference site. No scroll reveals,
+     no parallax, no sticky-header transform, no nav hover underline.
+     --------------------------------------------------------------------- */
+  --dur-instant: 0.1s;    /* buttons, icon hover */
+  --dur-field:   0.15s;   /* contact form fields */
+  --dur-slow:    0.3s;    /* newsletter input, carousel arrows */
+
+  --ease-linear: linear;
+  --ease-field:  cubic-bezier(0.33, 1, 0.68, 1);   /* ease-out-cubic */
+  --ease-out:    ease-out;
+
+  --btn-hover-opacity: 0.8;
+
+  --transition-button: opacity 0.1s linear;
+  --transition-icon:   background-color 0.1s linear, color 0.1s linear, box-shadow 0.1s linear;
+  --transition-field:  background-color 0.15s cubic-bezier(0.33, 1, 0.68, 1);
+  --transition-arrow:  opacity 0.3s;
+
+  /* ---------------------------------------------------------------------
+     8. BUTTON GEOMETRY
+     --------------------------------------------------------------------- */
+  --btn-height:         59px;       /* fixed; wrapped labels centre inside it */
+  --btn-padding-x:      32.064px;   /* 2.004rem; vertical padding is 0 */
+  --btn-font-size:      16px;
+  --btn-font-weight:    700;
+  --btn-letter-spacing: 0.02em;
+
+  --submit-padding: 19.2px 32.064px;   /* form submit derives height from padding */
+
+  --icon-button-size: 40px;
+  --icon-glyph-size:  24px;
+  --icon-gap-header:  21.6px;
+  --icon-gap-footer:  14px;
+  --arrow-size:       60px;
+  --arrow-inset:      115px;
+
+  /* ---------------------------------------------------------------------
+     9. IMAGES
+     --------------------------------------------------------------------- */
+  --image-overlay-opacity: 0;   /* no scrims anywhere */
+  --image-fit-media: cover;
+  --image-fit-mark:  contain;
+  --image-focal-point: 50% 50%;
+
+  /* ---------------------------------------------------------------------
+     10. BREAKPOINTS  (two, and they do NOT coincide)
+     --------------------------------------------------------------------- */
+  --bp-grid:  767px;   /* <= this: 8-column grid          */
+  --bp-nav:   799px;   /* <= this: burger menu            */
+  --bp-touch: 1024px;  /* pointer:coarse AND <= this: burger */
+}
+
+
+/* ============================================================================
+   FLUID HEADING SCALE
+   Exact reproduction of the reference, verified to +/-0.005px at 12 points.
+   V = size-value.  desktop: min((V-1)*1.2vw + 1rem, V*1rem)
+                    mobile : min((V-1)*1.2vh, (V-1)*10.8px) + 1rem
+   ========================================================================== */
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  font-weight: var(--fw-regular);
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--color-text);
+}
+
+h1 { font-size: min(3.6vw  + 1rem, 4rem  ); line-height: var(--lh-heading-1); }
+h2 { font-size: min(2.16vw + 1rem, 2.8rem); line-height: var(--lh-heading-2); }
+h3 { font-size: min(1.44vw + 1rem, 2.2rem); line-height: var(--lh-heading-3); }
+h4 { font-size: 1rem;                       line-height: var(--lh-heading-4); }
+
+/* Below 768px the reference scales headings off viewport HEIGHT, capped at 900px.
+   This is faithful. If you deviate, record it in the QA checklist. */
+@media (max-width: 767px) {
+  h1 { font-size: calc(min(3.6vh,  32.4px)  + 1rem); }
+  h2 { font-size: calc(min(2.16vh, 19.44px) + 1rem); }
+  h3 { font-size: calc(min(1.44vh, 12.96px) + 1rem); }
+  h4 { font-size: 1rem; }
+}
+
+/* Testimonial quote overrides V to 3 */
+.testimonial__quote { font-size: min(2.4vw + 1rem, 3rem); line-height: var(--lh-heading-2); }
+@media (max-width: 767px) {
+  .testimonial__quote { font-size: calc(min(2.4vh, 21.6px) + 1rem); }
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--base-font-size);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-body);
+  letter-spacing: var(--ls-body);
+  color: var(--color-text);
+  background: var(--color-background);
+}
+
+
+/* ============================================================================
+   CORE COMPONENT RULES
+   ========================================================================== */
+
+.container {
+  max-width: var(--max-page-width);
+  margin-inline: auto;
+}
+@media (max-width: 767px) {
+  .container { max-width: none; padding-inline: var(--site-gutter-mobile); }
+}
+
+.section        { padding-block: var(--space-section-desktop); }
+.section--small { padding-block: var(--space-section-small); }
+.section--flush { padding-block: 0; }
+
+/* Buttons -------------------------------------------------------------- */
+.btn {
+  display: inline-block;
+  height: var(--btn-height);
+  padding: 0 var(--btn-padding-x);
+  border: 0;
+  border-radius: var(--radius-button);
+  box-shadow: var(--shadow-button);
+  background-color: var(--color-button-bg, var(--color-button-bg-default));
+  color: var(--color-button-text);
+  font: var(--btn-font-weight) var(--btn-font-size) / normal var(--font-body);
+  letter-spacing: var(--btn-letter-spacing);
+  text-transform: none;   /* ALL-CAPS labels are typed, not transformed */
+  text-decoration: none;
+  transition: var(--transition-button);
+}
+.btn:hover  { opacity: var(--btn-hover-opacity); }
+.btn:active { opacity: var(--btn-hover-opacity); }
+
+/* Section colour themes re-point the button fill. This is the whole trick. */
+.theme-white      { --color-button-bg: var(--color-button-bg-default); }
+.theme-white-bold { --color-button-bg: var(--color-button-bg-white-bold); }
+.theme-dark-bold  { --color-button-bg: var(--color-button-bg-dark-bold); }
+.theme-bright     { --color-button-bg: var(--color-button-bg-bright); }
+
+/* Icon buttons: the ring is an inset shadow, NOT a border.
+   Using `border` here shifts the header by 2px per icon. */
+.icon-btn {
+  width: var(--icon-button-size);
+  height: var(--icon-button-size);
+  padding: 10px;
+  border-radius: var(--radius-icon-button);
+  background: transparent;
+  color: var(--color-icon);
+  box-shadow: var(--ring-icon);
+  transition: var(--transition-icon);
+}
+.icon-btn:hover {
+  background-color: var(--color-icon-hover-bg);
+  color: var(--color-icon-hover-fg);
+  box-shadow: none;             /* the ring dissolves as the fill arrives */
+}
+
+/* Nav ------------------------------------------------------------------- */
+.nav__link {
+  font: var(--fw-regular) 16px / 20px var(--font-body);
+  color: var(--color-text);
+  text-decoration: none;
+  padding: 1.6px 0;
+}
+.nav__link:hover { /* intentionally empty — the reference has NO nav hover state */ }
+
+/* Active page: a 1px painted gradient, not text-decoration, not a border. */
+.nav__link--active {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: repeat-x;
+  background-size: 1px 1px;
+  background-position: 0 calc(100% - 0.1em);
+}
+
+/* Sage highlight behind headings.
+   Reference renders this as an inline SVG path stroked at 0.4em, BEHIND the
+   glyphs (isFront:false), with its draw animation disabled. */
+.highlight {
+  position: relative;
+  display: inline;
+}
+.highlight::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0.1em;
+  height: 0.4em;
+  background: var(--chb-sage);
+  z-index: -1;
+}
+
+/* Form fields ----------------------------------------------------------- */
+.field {
+  background-color: var(--color-background-field);
+  color: var(--color-text-field);
+  border: var(--border-field);
+  border-radius: var(--radius-field);
+  padding: 10px;
+  font: var(--fw-regular) 16px var(--font-body);
+  transition: var(--transition-field);
+}
+.field:hover { background-color: rgba(250, 250, 250, 0.604); }
+.field:focus {
+  background-color: rgba(250, 250, 250, 0.965);
+  outline: 2px solid var(--color-focus-outline);
+}
+
+/* Images ---------------------------------------------------------------- */
+img { border-radius: var(--radius-image); box-shadow: var(--shadow-image); filter: none; }
+.img--media { object-fit: var(--image-fit-media); object-position: var(--image-focal-point); }
+.img--mark  { object-fit: var(--image-fit-mark); }
+
+/* Motion ---------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

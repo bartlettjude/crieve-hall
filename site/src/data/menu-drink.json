@@ -1,0 +1,50 @@
+{
+  "title": "Drink Menu",
+  "note": "Alternate milks — oat, almond, breve — at no upcharge.",
+  "groups": [
+    {
+      "title": "Coffee",
+      "items": [
+        { "name": "Drip", "price": "$2.25 / $2.75 / $3.25" },
+        { "name": "Iced Coffee", "price": "$3.50" },
+        { "name": "Doppio", "price": "$2.75" },
+        { "name": "Cortado", "price": "$3.50" },
+        { "name": "Cappuccino", "price": "$4.00" },
+        { "name": "Cuban*", "price": "$4.50 / $5.25" },
+        { "name": "Latte", "price": "$5.00" },
+        { "name": "Americano", "price": "$3.00" }
+      ]
+    },
+    {
+      "title": "Non-Espresso",
+      "items": [
+        { "name": "Chai Latte*", "price": "$5.00" },
+        { "name": "Matcha Latte", "price": "$5.00" },
+        { "name": "Earl Grey Tea", "price": "$3.00" },
+        { "name": "London Fog", "price": "$4.50" },
+        { "name": "Hot Chocolate", "price": "$1.50 / $2.25 / $3.00" },
+        { "name": "Lemonade", "price": "$4.00", "desc": "Add raspberry or lavender." },
+        { "name": "Kids Club Milk Steamer", "price": "$1.50 / $2.25 / $3.00", "desc": "Add housemade strawberry syrup, mocha, or honey cinnamon." }
+      ]
+    },
+    {
+      "title": "Seasonal Drinks",
+      "items": [
+        { "name": "Samoa Latte", "price": "$5.75", "desc": "Your favorite boxed cookie in latte form — toasted coconut, mocha, salted caramel, topped with coconut flakes." },
+        { "name": "Lemonberry Matcha", "price": "$5.50", "desc": "A perfect balance of tart & sweet — huckleberry and house-made lemonade combined with matcha." },
+        { "name": "Orange Dream Doppio", "price": "$4.50", "desc": "Double shot of espresso over ice, topped with vanilla cold foam & orange zest." },
+        { "name": "Frosted Iced Coffee", "price": "$5.50", "desc": "An icy cool spin on our classic iced coffee — frosted mint, iced coffee, topped with vanilla cold foam & a sprinkle of sea salt." }
+      ]
+    },
+    {
+      "title": "Add-ons",
+      "items": [
+        { "name": "Alternate milks — oat, almond, breve", "price": "No upcharge" },
+        { "name": "Double shot of espresso", "price": "+ $1.50" },
+        { "name": "Syrups", "price": "+ $0.60", "desc": "Vanilla, caramel*, mocha, white mocha*, maple, honey, sugar free vanilla." },
+        { "name": "Seasonal cold foam", "price": "+ $1" }
+      ]
+    }
+  ],
+  "legend": "*Contains dairy."
+}

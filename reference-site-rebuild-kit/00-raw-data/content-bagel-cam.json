@@ -1,0 +1,17 @@
+{
+  "path": "/bagel-cam",
+  "title": "Bagel Cam — Crieve Hall Bagel Co.",
+  "metaDesc": null,
+  "ogTitle": "Bagel Cam —  Crieve Hall Bagel Co.",
+  "ogImage": null,
+  "h1Count": 1,
+  "content": [
+    "[h1] Bagel Cam",
+    "[h3] We’re doing it live!",
+    "[BUTTON] Order Catering"
+  ],
+  "links": [
+    "Order Catering -> https://docs.google.com/forms/d/e/1FAIpQLSdEJg1JZJv5NGpeHncGMFNyyVcJh0UXFak9RGN9jrWuazsKmQ/viewform",
+    "Bagel Cam -> /bagel-cam"
+  ]
+}

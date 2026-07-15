@@ -1,0 +1,53 @@
+---
+import { Picture } from 'astro:assets';
+
+// One wrapper so every image on the site gets the same treatment:
+// AVIF -> WebP -> original fallback, a real srcset, and an explicit
+// width/height box so nothing shifts while it loads (CLS target is 0).
+const IMAGES = import.meta.glob<{ default: ImageMetadata }>(
+  '../assets/images/*.{jpg,jpeg,png}',
+  { eager: true }
+);
+
+interface Props {
+  src: string;                 // filename, e.g. "hero.jpg"
+  alt: string;
+  widths?: number[];
+  sizes?: string;
+  eager?: boolean;
+  /** Set for the seals and wordmark. Everything else falls back to JPEG —
+   *  several source photos are PNGs, and a PNG fallback of a photograph is
+   *  ~20x the bytes of the same image as JPEG. */
+  transparent?: boolean;
+  class?: string;
+  role?: string;
+  style?: string;
+}
+
+const {
+  src, alt, widths, sizes = '(max-width: 767px) 100vw, 1115px',
+  eager = false, transparent = false, class: className, role, style,
+} = Astro.props;
+
+const mod = IMAGES[`../assets/images/${src}`];
+if (!mod) throw new Error(`Img: no such asset "${src}"`);
+const image = mod.default;
+
+// Never upscale past the source.
+const candidates = (widths ?? [390, 750, 1115, 1440, 2000]).filter((w) => w <= image.width);
+if (!candidates.length) candidates.push(image.width);
+---
+<Picture
+  src={image}
+  alt={alt}
+  formats={['avif', 'webp']}
+  fallbackFormat={transparent ? 'png' : 'jpeg'}
+  widths={candidates}
+  sizes={sizes}
+  loading={eager ? 'eager' : 'lazy'}
+  decoding={eager ? 'sync' : 'async'}
+  fetchpriority={eager ? 'high' : 'auto'}
+  class={className}
+  role={role}
+  style={style}
+/>

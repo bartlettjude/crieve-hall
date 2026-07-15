@@ -1,0 +1,92 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import locations from '../data/locations.json';
+import '../styles/tokens.css';
+import '../styles/base.css';
+import '../styles/components.css';
+
+interface Props {
+  title: string;
+  description: string;
+  /** Section colour theme. Drives the button fill — never hard-code it.
+   *  white/default -> sage. white-bold -> navy (every inner page). */
+  theme?: 'white' | 'white-bold' | 'dark-bold' | 'bright';
+  image?: string;
+}
+
+const { title, description, theme = 'white-bold', image = '/images/hero.jpg' } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const ogImage = new URL(image, Astro.site).href;
+
+// The reference has no structured data at all. Both locations, with hours.
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': locations.map((l) => ({
+    '@type': 'Bakery',
+    '@id': `https://www.crievehallbagel.co/#${l.name.toLowerCase().replace(/\s+/g, '-')}`,
+    name: `Crieve Hall Bagel Co. — ${l.name}`,
+    image: ogImage,
+    url: 'https://www.crievehallbagel.co/',
+    telephone: l.telephone,
+    servesCuisine: 'Bagels',
+    priceRange: '$',
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: l.street,
+      addressLocality: 'Nashville',
+      addressRegion: 'TN',
+      postalCode: l.city.split(' ').pop(),
+      addressCountry: 'US',
+    },
+    geo: { '@type': 'GeoCoordinates', latitude: l.geo.lat, longitude: l.geo.lng },
+    openingHoursSpecification: [{
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],
+      opens: l.hours[0].split(' - ')[0],
+      closes: l.hours[0].split(' - ')[1],
+    }],
+    sameAs: [
+      'https://www.instagram.com/crievehallbagelco/',
+      'https://www.youtube.com/@CrieveHallBagelCo/shorts',
+      'https://www.tiktok.com/@crievehallbagelco',
+    ],
+  })),
+};
+---
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/images/logo-seal.png" />
+  <link rel="preload" href="/fonts/roboto-slab-400.woff2" as="font" type="font/woff2" crossorigin />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Crieve Hall Bagel Co." />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:image" content={ogImage} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={ogImage} />
+
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+</head>
+
+<body class={`theme-${theme}`}>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <Header />
+  <main id="main" class="page">
+    <slot />
+  </main>
+  <Footer />
+</body>
+</html>

@@ -1,0 +1,264 @@
+{
+  "url": "/store",
+  "viewport": [
+    1440,
+    900
+  ],
+  "docHeight": 1642,
+  "header": {
+    "height": 220,
+    "position": "fixed",
+    "zIndex": "10",
+    "bg": "#000000 @0",
+    "innerBg": "#000000 @0",
+    "innerPadding": "0px 0px 0px 0px",
+    "innerMaxWidth": "none",
+    "logo": {
+      "rendered": "146x146",
+      "file": "Untitled+design+(8).png",
+      "natural": "1500x1500"
+    },
+    "classes": "bright-inverse header theme-col--primary"
+  },
+  "announcementBar": {
+    "height": 46,
+    "bg": "#1A1362",
+    "zIndex": "10000",
+    "text": "Our Inglewood location is NOW OPEN! Come see us at 3701 Gallatin Pike."
+  },
+  "footer": {
+    "height": 367,
+    "bg": "#000000 @0",
+    "paintedBg": "#F5F4F3 @0",
+    "wrapperPadding": "47.52px 47.52px",
+    "text": "",
+    "socialCount": 3,
+    "links": [
+      "(icon) -> https://www.instagram.com/crievehallbagelco/",
+      "(icon) -> https://www.youtube.com/@CrieveHallBagelCo/shorts",
+      "(icon) -> https://www.tiktok.com/@crievehallbagelco"
+    ]
+  },
+  "sections": [
+    {
+      "i": 0,
+      "height": 479,
+      "themeClasses": [
+        "white"
+      ],
+      "sectionBg": null,
+      "sectionBgMedia": null,
+      "wrapperPadding": "47.52px 0px 47.52px 0px",
+      "contentMaxWidth": "none",
+      "contentWidth": 1440,
+      "heading": "H1: Shop CHBCo.",
+      "buttons": [],
+      "imgs": 0
+    },
+    {
+      "i": 1,
+      "height": 202,
+      "themeClasses": [
+        "white"
+      ],
+      "sectionBg": null,
+      "sectionBgMedia": null,
+      "wrapperPadding": "0px 0px 0px 0px",
+      "contentMaxWidth": "none",
+      "contentWidth": 1440,
+      "heading": "H2: Pre-orders",
+      "buttons": [],
+      "imgs": 0
+    },
+    {
+      "i": 2,
+      "height": 594,
+      "themeClasses": [],
+      "sectionBg": null,
+      "sectionBgMedia": null,
+      "wrapperPadding": "95.04px 0px 95.04px 0px",
+      "contentMaxWidth": "none",
+      "contentWidth": 1440,
+      "heading": null,
+      "buttons": [],
+      "imgs": 0
+    },
+    {
+      "i": 3,
+      "height": 367,
+      "themeClasses": [],
+      "sectionBg": null,
+      "sectionBgMedia": null,
+      "wrapperPadding": "47.52px 0px 47.52px 0px",
+      "contentMaxWidth": "none",
+      "contentWidth": 1440,
+      "heading": null,
+      "buttons": [],
+      "imgs": 1
+    }
+  ],
+  "typo": {
+    "h1": [
+      {
+        "text": "Shop CHBCo.",
+        "fontFamily": "\"Roboto Slab\"",
+        "fontSize": "64px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "56.32px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#1A1362",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Bagels, Subscriptions, Holiday Pre-Orders and more!",
+        "fontFamily": "\"Roboto Slab\"",
+        "fontSize": "35.2px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "33.5104px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#1A1362",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      }
+    ],
+    "h4": [
+      {
+        "text": "No results found",
+        "fontFamily": "\"Roboto Slab\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "16px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#1A1362",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      }
+    ],
+    "p": [
+      {
+        "text": "Our Inglewood location is NOW OPEN! Come see us at 3701",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#FFFFFF",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      },
+      {
+        "text": "No results match your search. Try removing a few filter",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#1A1362",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      }
+    ],
+    ".header-nav-item a": [
+      {
+        "text": "Our Story",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#1A1362",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      }
+    ],
+    ".sqs-announcement-bar-text p": [
+      {
+        "text": "Our Inglewood location is NOW OPEN! Come see us at 3701",
+        "fontFamily": "\"Helvetica Neue\", Arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "20px",
+        "textTransform": "none",
+        "fontStyle": "normal",
+        "color": "#FFFFFF",
+        "marginTop": "0px",
+        "marginBottom": "0px"
+      }
+    ]
+  },
+  "colors": [
+    {
+      "hex": "#1A1362",
+      "count": 21,
+      "roles": {
+        "background": 1,
+        "text": 20
+      }
+    },
+    {
+      "hex": "#FFFFFF",
+      "count": 2,
+      "roles": {
+        "text": 2
+      }
+    },
+    {
+      "hex": "#90B09D",
+      "count": 2,
+      "roles": {
+        "background": 1,
+        "text": 1
+      }
+    },
+    {
+      "hex": "#F5F4F3",
+      "count": 1,
+      "roles": {
+        "background": 1
+      }
+    },
+    {
+      "hex": "#000000",
+      "count": 1,
+      "roles": {
+        "text": 1
+      }
+    }
+  ],
+  "imgs": [
+    {
+      "file": "Untitled+design+(8).png",
+      "natural": "1500x1500",
+      "rendered": "146x146",
+      "ratio": "1.000",
+      "objectFit": "fill",
+      "radius": "0px",
+      "alt": " Crieve Hall Bagel Co."
+    },
+    {
+      "file": "NEW+CHBC+no.png",
+      "natural": "176x176",
+      "rendered": "177x177",
+      "ratio": "1.000",
+      "objectFit": "contain",
+      "radius": "0px",
+      "alt": "(empty)"
+    }
+  ]
+}

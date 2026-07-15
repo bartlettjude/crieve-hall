@@ -1,0 +1,76 @@
+{
+  "title": "Catering Menu",
+  "note": "We require 48 hours notice. Ask about making any bagelwich box a party box, with a bottled beverage and a bag of chips per guest.",
+  "groups": [
+    {
+      "title": "Bagel Boxes",
+      "items": [
+        { "name": "6 Bagel Box", "price": "$30", "desc": "6 assorted sliced bagels with 2 × 8oz flavor schmear of your choice." },
+        { "name": "12 Bagel Box", "price": "$50", "desc": "12 assorted sliced bagels with 1 × 8oz plain and 3 × 8oz flavor schmear of your choice." },
+        { "name": "18 Bagel Box", "price": "$70", "desc": "18 assorted sliced bagels with 2 × 8oz plain and 4 × 8oz flavor schmears of your choice." }
+      ]
+    },
+    {
+      "title": "Bagelwich Boxes",
+      "note": "Priced as set of 6 / set of 12.",
+      "items": [
+        { "name": "Breakfast Bagelwich", "price": "$60 / $120", "desc": "Plain sourdough bagels with egg, cheddar cheese, and choice of bacon, pork, or chicken sausage." },
+        { "name": "Lox Bagelwich", "price": "$75 / $150", "desc": "Plain sourdough bagels with chive schmear, tomato, cucumber, red onion, capers and lox." },
+        { "name": "Fig and Pig Bagelwich", "price": "$70 / $140", "desc": "Plain sourdough bagel with our whipped feta, fig jam, bacon and arugula." },
+        { "name": "Vegan Bagelwich", "price": "$65 / $130", "desc": "Plain sourdough bagels with vegan plain schmear, Beyond® vegan sausage, tomato, arugula and red onion." },
+        { "name": "Veggie Bagelwich", "price": "$55 / $110", "desc": "Plain sourdough bagels with chive schmear, tomato, cucumber, red onion, capers, and arugula." },
+        { "name": "New Menu Bagelwich", "price": "Ask us", "desc": "Curious about this month's bagelwich special? Ask us about our bagelwich option, available in both sets of 6 and 12. Pricing to be determined." }
+      ]
+    },
+    {
+      "title": "Lox Trays",
+      "items": [
+        { "name": "20 oz Lox Tray", "price": "$50", "desc": "20 ounces of lox, cucumbers, tomatoes, red onion, and capers." },
+        { "name": "40 oz Lox Tray", "price": "$100", "desc": "40 ounces of lox, cucumbers, tomatoes, red onion, and capers." }
+      ]
+    },
+    {
+      "title": "Snack Boxes",
+      "note": "Assorted sourdough bagels cut in fourths with a variety of schmears. Great for dipping.",
+      "items": [
+        { "name": "Set of 12 (4 × 8oz schmears)", "price": "$50" },
+        { "name": "Set of 18 (6 × 8oz schmears)", "price": "$75" },
+        { "name": "Set of 24 (8 × 8oz schmears)", "price": "$100" }
+      ]
+    },
+    {
+      "title": "Baked Goods",
+      "note": "Seasonal flavors for each.",
+      "items": [
+        { "name": "Jumbo Muffins (GF) — box of 6", "price": "$30" },
+        { "name": "Scones — box of 6", "price": "$35" },
+        { "name": "Poptarts — box of 6", "price": "$40" },
+        { "name": "Cinnamon Rolls — box of 6", "price": "$48" },
+        { "name": "Mini Muffins — box of 12", "price": "$12" },
+        { "name": "Mini Cinnamon Rolls — box of 12", "price": "$45" },
+        { "name": "Variety Box", "price": "$45", "desc": "Mixture of our favorite baked goods." }
+      ]
+    },
+    {
+      "title": "Drinks",
+      "note": "Additional drinks available upon request.",
+      "items": [
+        { "name": "Drip Coffee", "price": "$25", "desc": "96oz carafe." },
+        { "name": "Iced Coffee", "price": "$35", "desc": "1 gallon, ice not included." },
+        { "name": "Orange Juice", "price": "$15" },
+        { "name": "Iced Tea", "price": "$10", "desc": "1 gallon." },
+        { "name": "Batch Iced Latte — whole milk", "price": "$45", "desc": "Gallon latte." },
+        { "name": "Batch Iced Latte — almond or oat milk", "price": "$55", "desc": "Gallon latte." }
+      ]
+    },
+    {
+      "title": "Paper Goods & Per-Head",
+      "items": [
+        { "name": "Plates, knives, napkins", "price": "$0.15", "desc": "Based on head count." },
+        { "name": "Drip Coffee", "price": "$3.00" },
+        { "name": "Iced Coffee and Batch Latte", "price": "$4.00" }
+      ]
+    }
+  ],
+  "legend": "Bagel flavors: Plain, Sea Salt, Blueberry, Rosemary, Cheddar, Jalapeno Cheddar, Cinnamon Sugar, Chocolate Chip, Everything, and Sesame. Schmear flavors: Plain, Chive, Sundried Tomato, Maple Walnut, Toasted Everything, Strawberry, Vegan, and Butter."
+}

@@ -1,0 +1,28 @@
+---
+// Fill is theme-scoped: it inherits --color-button-bg from the section's
+// theme class. Never hard-code it — sage on the homepage hero, navy everywhere
+// else, from one component.
+//
+// Label colour: the reference paints #FFFFFF on sage, which measures 2.36:1 and
+// fails WCAG AA. On sage we use navy (6.76:1). On navy we keep white (13.6:1).
+interface Props {
+  href: string;
+  external?: boolean;
+  class?: string;
+}
+const { href, external = true, class: className } = Astro.props;
+const rel = external ? 'noopener' : undefined;
+const target = external ? '_blank' : undefined;
+---
+<a class:list={['btn', className]} href={href} target={target} rel={rel}>
+  <slot />
+</a>
+
+<style is:global>
+  /* Sage fill -> navy label. Navy fill -> white label. */
+  .theme-white .btn,
+  .theme-bright .btn,
+  .hero .btn { color: var(--color-button-text-a11y); }
+  .theme-white-bold .btn,
+  .theme-dark-bold .btn { color: var(--color-button-text); }
+</style>

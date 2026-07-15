@@ -1,0 +1,42 @@
+---
+import Icon from './Icon.astro';
+import testimonials from '../data/testimonials.json';
+import Img from './Img.astro';
+// C8 — 4 slides, not autoplay. Arrows sit at left/right: 115px on desktop and
+// relocate below the attribution on mobile.
+// The reference watermark is a ~90 KB JPEG; this is the seal at 5% opacity.
+---
+<section class="testimonials" aria-label="What people are saying">
+  <Img class="testimonials__watermark" src="seal-navy.png" alt="" sizes="900px" widths={[600, 900]} transparent />
+
+  <div class="container testimonials__inner">
+    <div id="slides" aria-live="polite">
+      {testimonials.map((t, i) => (
+        <figure class="testimonial" data-active={i === 0 ? '' : undefined}>
+          <blockquote class="testimonial__quote">{t.quote}</blockquote>
+          <figcaption class="testimonial__attr">— {t.name}</figcaption>
+        </figure>
+      ))}
+    </div>
+
+    <button class="carousel-arrow carousel-arrow--prev" data-dir="-1" aria-label="Previous"><Icon name="arrow-left" /></button>
+    <button class="carousel-arrow carousel-arrow--next" data-dir="1" aria-label="Next"><Icon name="arrow-right" /></button>
+
+    <div class="carousel-arrows-mobile">
+      <button class="carousel-arrow" data-dir="-1" aria-label="Previous"><Icon name="arrow-left" /></button>
+      <button class="carousel-arrow" data-dir="1" aria-label="Next"><Icon name="arrow-right" /></button>
+    </div>
+  </div>
+</section>
+
+<script>
+  const slides = [...document.querySelectorAll<HTMLElement>('.testimonial')];
+  let i = 0;
+  const show = (n: number) => {
+    i = (n + slides.length) % slides.length;
+    slides.forEach((s, k) => s.toggleAttribute('data-active', k === i));
+  };
+  document.querySelectorAll<HTMLButtonElement>('[data-dir]').forEach((btn) =>
+    btn.addEventListener('click', () => show(i + Number(btn.dataset.dir)))
+  );
+</script>

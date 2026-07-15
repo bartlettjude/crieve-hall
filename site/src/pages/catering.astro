@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import Button from '../components/Button.astro';
+import MenuDoc from '../components/MenuDoc.astro';
+import Img from '../components/Img.astro';
+import catering from '../data/menu-catering.json';
+
+const FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSdEJg1JZJv5NGpeHncGMFNyyVcJh0UXFak9RGN9jrWuazsKmQ/viewform';
+
+// C14 — 12 phone snapshots, 2 columns, captions beneath. Order matches the
+// reference exactly.
+const BOXES = [
+  ['bagel-box', 'Bagel Box'],
+  ['breakfast-bagelwich-box', 'Breakfast Bagelwich Box'],
+  ['veggie-bagelwich-box', 'Veggie Bagelwich Box'],
+  ['lox-bagelwich-box', 'Lox Bagelwich Box'],
+  ['fig-and-pig-bagelwich-box', 'Fig and Pig Bagelwich Box'],
+  ['tba-bagelwich-box', 'T.B.A. Bagelwich Box'],
+  ['lox-tray', '20 or 40 oz Lox Tray'],
+  ['snack-box', 'Snack Box with a Variety of Schmear'],
+  ['pop-tart', 'Pop Tart'],
+  ['variety-box', 'Variety Box'],
+  ['mini-cinnamon-rolls', 'Mini Cinnamon Rolls'],
+  ['scones-box', 'Scones Box'],
+];
+---
+<Base
+  title="Catering — Crieve Hall Bagel Co."
+  description="Bagel boxes, bagelwich boxes, lox trays and baked goods for your next event in Nashville. We require 48 hours notice."
+>
+  <section class="section">
+    <div class="container">
+      <div class="page-head">
+        <div class="page-head__copy">
+          <h1 class="page-head__title h1--catering"><span class="highlight">Catering</span></h1>
+          <p class="page-head__lede">
+            Let us cater your next event with our delicious, fresh bagels made with whole ingredients.
+          </p>
+          <p class="page-head__lede">We require <strong>48 hours notice</strong>.</p>
+        </div>
+        <div class="page-head__cta">
+          <Button href={FORM}>Order Catering</Button>
+        </div>
+      </div>
+
+      <div class="catering__layout">
+        <div class="caption-grid">
+          {BOXES.map(([slug, caption]) => (
+            <figure>
+              <Img
+                src={`catering-${slug}.jpg`}
+                alt={caption}
+                sizes="(max-width: 767px) 100vw, 270px"
+                widths={[270, 540]}
+              />
+              <figcaption>{caption}</figcaption>
+            </figure>
+          ))}
+        </div>
+
+        <!-- Prices below are live text; the reference locks them in a PNG. -->
+        <MenuDoc
+          menu={catering}
+          columns={false}
+          art={{ src: 'menu-catering-art.png', alt: 'The printed Spring 2025 catering menu, illustrated' }}
+        />
+      </div>
+    </div>
+  </section>
+</Base>

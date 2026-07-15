@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Crieve Hall",
+    "street": "4825 Trousdale Dr. #228",
+    "city": "Nashville, TN 37220",
+    "hours": ["6:30 AM - 2:30 PM", "Open 7 Days"],
+    "closed": ["New Year's Day", "Independence Day", "Thanksgiving Day", "Christmas Day"],
+    "map": "https://www.google.com/maps?q=4825+Trousdale+Dr+%23228,+Nashville,+TN+37220&output=embed",
+    "geo": { "lat": 36.0587, "lng": -86.7614 },
+    "telephone": "+1-615-953-2262"
+  },
+  {
+    "name": "Inglewood",
+    "street": "3701 Gallatin Pike Unit A",
+    "city": "Nashville, TN 37216",
+    "hours": ["7:00 AM - 2:30 PM", "Open 7 Days"],
+    "closed": ["New Year's Day", "Independence Day", "Thanksgiving Day", "Christmas Day"],
+    "map": "https://www.google.com/maps?q=3701+Gallatin+Pike+Unit+A,+Nashville,+TN+37216&output=embed",
+    "geo": { "lat": 36.2126, "lng": -86.7376 },
+    "telephone": "+1-615-953-2262"
+  }
+]

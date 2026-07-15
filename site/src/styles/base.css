@@ -1,0 +1,122 @@
+/* ============================================================================
+   Base — reset, font loading, layout primitives.
+   Design tokens and the fluid heading scale live in tokens.css (verbatim from
+   the audit). Nothing here overrides them.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Roboto Slab";
+  src: url("/fonts/roboto-slab-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+                 U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193,
+                 U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, p, figure, blockquote, dl, dd { margin: 0; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+img, svg, iframe { display: block; max-width: 100%; }
+img { height: auto; }
+button { font: inherit; color: inherit; cursor: pointer; background: none; border: 0; }
+a { color: inherit; }
+
+/* The reference has no visible focus ring outside the contact fields. Keyboard
+   users get one everywhere — colour is never the sole state indicator. */
+:focus-visible {
+  outline: 3px solid var(--chb-navy);
+  outline-offset: 2px;
+}
+.theme-bright :focus-visible,
+.locations :focus-visible {
+  outline-color: #fff;
+}
+
+.skip-link {
+  position: absolute;
+  left: 8px;
+  top: -100px;
+  z-index: 20000;
+  padding: 12px 20px;
+  background: var(--chb-navy);
+  color: #fff;
+  font: 700 16px var(--font-body);
+  text-decoration: none;
+  transition: top 0.1s linear;
+}
+.skip-link:focus { top: 8px; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Layout ------------------------------------------------------------------ */
+
+/* Clears the fixed header. The reference reserves this on the first section. */
+.page { padding-top: var(--header-height-desktop); }
+@media (max-width: 799px) {
+  .page { padding-top: var(--header-height-mobile); }
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-page-width);
+  margin-inline: auto;
+}
+@media (max-width: 767px) {
+  .container { max-width: none; padding-inline: var(--site-gutter-mobile); }
+}
+
+.section { padding-block: var(--space-section-desktop); }
+.section--small { padding-block: var(--space-section-small); }
+.section--flush { padding-block: 0; }
+
+/* Inner-page skeleton: h1 + h3 + right-aligned CTA, then imagery.
+   Every page below the homepage uses this. */
+.page-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 40px 32px;
+}
+.page-head__copy { max-width: 646px; }
+.page-head__title { margin-bottom: 28px; }
+.page-head__lede {
+  font-family: var(--font-heading);
+  font-size: 35.2px;
+  line-height: var(--lh-heading-3);
+  color: var(--color-text);
+}
+.page-head__lede + .page-head__lede { margin-top: 20px; }
+.page-head__note {
+  margin-top: 20px;
+  font-size: 16px;
+  line-height: var(--lh-body);
+}
+.page-head__cta { justify-self: end; }
+.page-head__cta--stack { display: flex; flex-direction: column; align-items: stretch; gap: 16px; }
+
+@media (max-width: 767px) {
+  .page-head { grid-template-columns: 1fr; gap: 28px; }
+  .page-head__lede { font-size: 24px; }
+  .page-head__cta { justify-self: start; }
+  .page-head__cta .btn { display: flex; width: 100%; align-items: center; justify-content: center; text-align: center; }
+}
+
+/* prefers-reduced-motion block ships in tokens.css */

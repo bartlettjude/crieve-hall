@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import Button from '../components/Button.astro';
+import Img from '../components/Img.astro';
+
+// NOT linked from the nav — reachable only by direct URL. There is no camera
+// feed; the image on the reference is named "Catering Menu.png". This page
+// looks abandoned. Ported so nothing is silently dropped, but it needs a client
+// decision: give it a real feed, or 301 it to /catering/.
+const FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSdEJg1JZJv5NGpeHncGMFNyyVcJh0UXFak9RGN9jrWuazsKmQ/viewform';
+---
+<Base
+  title="Bagel Cam — Crieve Hall Bagel Co."
+  description="A peek behind the counter at Crieve Hall Bagel Co."
+>
+  <meta name="robots" content="noindex, follow" slot="head" />
+
+  <section class="section">
+    <div class="container">
+      <div class="page-head">
+        <div class="page-head__copy">
+          <h1 class="page-head__title h1--bagelcam"><span class="highlight">Bagel Cam</span></h1>
+          <p class="page-head__lede">We're doing it live!</p>
+        </div>
+        <div class="page-head__cta">
+          <Button href={FORM}>Order Catering</Button>
+        </div>
+      </div>
+
+      <Img
+        style="margin-top:64px"
+        src="bagel-cam.png"
+        alt="The Crieve Hall Bagel Co. catering menu"
+        sizes="501px"
+        widths={[501, 1002]}
+      />
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,56 @@
+---
+// C9 — two stacked 6.6vmax sections sharing #90B09D, reading as one panel.
+// The h1 sits only above the first block; the second is a bare map + hours.
+// Maps are click-to-load facades: two eager Google iframes cost ~600 KB.
+interface Props {
+  location: { name: string; street: string; city: string; hours: string[]; closed: string[]; map: string };
+  heading?: string;
+}
+const { location: l, heading } = Astro.props;
+---
+<section class="locations section theme-bright">
+  <div class="container">
+    {heading && <h1 class="locations__title">{heading}</h1>}
+
+    <div class="locations__inner">
+      <!-- Deferred until scrolled into view: two eager Google embeds pull ~600 KB
+           and ~30 requests, which alone would blow the page budget. -->
+      <div class="locations__map" data-map={l.map} data-title={`Map — Crieve Hall Bagel Co. ${l.name}`}></div>
+
+      <div class="locations__text">
+        <h2 class="locations__name">{l.name}</h2>
+        <address style="font-style:normal">
+          {l.street}<br />{l.city}
+        </address>
+
+        <dl class="locations__group">
+          <dt>Hours</dt>
+          {l.hours.map((h) => <dd>{h}</dd>)}
+        </dl>
+
+        <dl class="locations__group">
+          <dt>Closed</dt>
+          {l.closed.map((c) => <dd>{c}</dd>)}
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  const io = new IntersectionObserver((entries, obs) => {
+    for (const e of entries) {
+      if (!e.isIntersecting) continue;
+      const el = e.target as HTMLElement;
+      const frame = document.createElement('iframe');
+      frame.src = el.dataset.map!;
+      frame.title = el.dataset.title!;
+      frame.loading = 'lazy';
+      frame.referrerPolicy = 'no-referrer-when-downgrade';
+      el.appendChild(frame);
+      obs.unobserve(el);
+    }
+  }, { rootMargin: '400px' });
+
+  document.querySelectorAll<HTMLElement>('[data-map]').forEach((el) => io.observe(el));
+</script>

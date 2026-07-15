@@ -1,0 +1,49 @@
+---
+// Renders a menu as semantic HTML. On the reference site every item, price,
+// description and allergen note below is a pixel inside a JPEG — unreadable by
+// search engines, screen readers, translation, and text zoom.
+import Img from './Img.astro';
+
+interface MenuItem { name: string; price?: string; desc?: string; }
+interface Group { title: string; note?: string; items: MenuItem[]; }
+interface Props {
+  menu: { title: string; note?: string; groups: Group[]; legend?: string };
+  /** The original illustrated artwork, offered as a download alongside. */
+  art?: { src: string; alt: string };
+  columns?: boolean;
+}
+const { menu, art, columns = true } = Astro.props;
+---
+<section class="menu-card" aria-labelledby={`menu-${menu.title.replace(/\s+/g, '-').toLowerCase()}`}>
+  <h2 class="menu-card__title" id={`menu-${menu.title.replace(/\s+/g, '-').toLowerCase()}`}>{menu.title}</h2>
+  {menu.note && <p class="menu-card__note">{menu.note}</p>}
+
+  <div class:list={[{ 'menu-cols': columns }]}>
+    {menu.groups.map((group) => (
+      <section class="menu-group">
+        <h3 class="menu-group__title">{group.title}</h3>
+        {group.note && <p class="menu-item__desc" style="margin-bottom:12px">{group.note}</p>}
+        <dl class="menu-list">
+          {group.items.map((item) => (
+            <div class="menu-item">
+              <dt class="menu-item__name">{item.name}</dt>
+              {item.price
+                ? <dd class="menu-item__price">{item.price}</dd>
+                : <dd class="menu-item__price" aria-hidden="true"></dd>}
+              {item.desc && <dd class="menu-item__desc">{item.desc}</dd>}
+            </div>
+          ))}
+        </dl>
+      </section>
+    ))}
+  </div>
+
+  {menu.legend && <p class="menu-legend">{menu.legend}</p>}
+
+  {art && (
+    <details class="menu-art">
+      <summary>View the printed {menu.title.toLowerCase()}</summary>
+      <Img src={art.src} alt={art.alt} sizes="552px" widths={[552, 1104]} />
+    </details>
+  )}
+</section>
